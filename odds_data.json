@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19T20:34:55.489666",
+  "last_updated": "2026-12-19T20:38:53.612463",
   "stats": {
-    "total_scraped": 4129,
+    "total_scraped": 4123,
     "matched_events": 411,
     "bookmakers": [
       "SoccaBet Ghana",
@@ -10,7 +10,7 @@
       "Pinnacle",
       "SportyBet Ghana"
     ],
-    "scrape_time_seconds": 44.7298800945282
+    "scrape_time_seconds": 42.670578479766846
   },
   "matches": [
     {
@@ -167,7 +167,7 @@
           "bookmaker": "Betway Ghana",
           "event_id": "72221512",
           "event_league_id": null,
-          "home_odds": 2.15,
+          "home_odds": 2.17,
           "draw_odds": 3.35,
           "away_odds": 3.35
         },
@@ -183,9 +183,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72221512",
           "event_league_id": null,
-          "home_odds": 2.22,
+          "home_odds": 2.24,
           "draw_odds": 3.44,
-          "away_odds": 3.58
+          "away_odds": 3.55
         }
       ]
     },
@@ -6327,9 +6327,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76907664",
           "event_league_id": null,
-          "home_odds": 1.62,
-          "draw_odds": 3.9,
-          "away_odds": 4.4
+          "home_odds": 1.6,
+          "draw_odds": 4.0,
+          "away_odds": 4.5
         }
       ]
     },
@@ -10870,19 +10870,11 @@
       ]
     },
     {
-      "home_team": "Real Madrid (Bob)",
-      "away_team": "Liverpool (Sheva)",
+      "home_team": "Liverpool (Sheva)",
+      "away_team": "Real Madrid (Bob)",
       "league": "Esoccer Battle Volta",
-      "start_time": 1797712740,
+      "start_time": 1797715440,
       "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780849688",
-          "event_league_id": 2764505,
-          "home_odds": 5.64,
-          "draw_odds": 4.8,
-          "away_odds": 1.41
-        },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "780850200",
@@ -10890,6 +10882,14 @@
           "home_odds": 1.41,
           "draw_odds": 4.8,
           "away_odds": 5.64
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "780849688",
+          "event_league_id": 2764505,
+          "home_odds": 5.64,
+          "draw_odds": 4.8,
+          "away_odds": 1.41
         }
       ]
     },
@@ -10942,6 +10942,54 @@
       ]
     },
     {
+      "home_team": "Boreham Wood",
+      "away_team": "Wealdstone",
+      "league": "England National League",
+      "start_time": 1798297200,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "780976501",
+          "event_league_id": 1256221,
+          "home_odds": 1.24,
+          "draw_odds": 5.4,
+          "away_odds": 8.7
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72740962",
+          "event_league_id": null,
+          "home_odds": 1.27,
+          "draw_odds": 5.8,
+          "away_odds": 8.1
+        }
+      ]
+    },
+    {
+      "home_team": "Aldershot Town",
+      "away_team": "Woking",
+      "league": "England National League",
+      "start_time": 1798288200,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "780965720",
+          "event_league_id": 1256221,
+          "home_odds": 2.71,
+          "draw_odds": 3.54,
+          "away_odds": 2.2
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72740958",
+          "event_league_id": null,
+          "home_odds": 2.75,
+          "draw_odds": 3.6,
+          "away_odds": 2.25
+        }
+      ]
+    },
+    {
       "home_team": "Scunthorpe United",
       "away_team": "Altrincham",
       "league": "England National League",
@@ -10986,30 +11034,6 @@
           "home_odds": 1.29,
           "draw_odds": 5.8,
           "away_odds": 8.4
-        }
-      ]
-    },
-    {
-      "home_team": "Boreham Wood",
-      "away_team": "Wealdstone",
-      "league": "England National League",
-      "start_time": 1798297200,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780976501",
-          "event_league_id": 1256221,
-          "home_odds": 1.24,
-          "draw_odds": 5.4,
-          "away_odds": 8.7
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72740962",
-          "event_league_id": null,
-          "home_odds": 1.27,
-          "draw_odds": 5.8,
-          "away_odds": 8.1
         }
       ]
     },
@@ -11110,30 +11134,6 @@
       ]
     },
     {
-      "home_team": "Aldershot Town",
-      "away_team": "Woking",
-      "league": "England National League",
-      "start_time": 1798288200,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780965720",
-          "event_league_id": 1256221,
-          "home_odds": 2.71,
-          "draw_odds": 3.54,
-          "away_odds": 2.2
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72740958",
-          "event_league_id": null,
-          "home_odds": 2.75,
-          "draw_odds": 3.6,
-          "away_odds": 2.25
-        }
-      ]
-    },
-    {
       "home_team": "Kidderminster Harriers",
       "away_team": "Forest Green Rovers",
       "league": "England National League",
@@ -11230,30 +11230,6 @@
       ]
     },
     {
-      "home_team": "Halifax Town",
-      "away_team": "Solihull Moors",
-      "league": "England National League",
-      "start_time": 1797768000,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "777028974",
-          "event_league_id": 1256221,
-          "home_odds": 1.61,
-          "draw_odds": 3.94,
-          "away_odds": 4.335
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72740952",
-          "event_league_id": null,
-          "home_odds": 1.69,
-          "draw_odds": 4.1,
-          "away_odds": 4.2
-        }
-      ]
-    },
-    {
       "home_team": "Harrogate Town",
       "away_team": "Halifax Town",
       "league": "England National League",
@@ -11274,6 +11250,30 @@
           "home_odds": 1.93,
           "draw_odds": 3.8,
           "away_odds": 3.4
+        }
+      ]
+    },
+    {
+      "home_team": "Halifax Town",
+      "away_team": "Solihull Moors",
+      "league": "England National League",
+      "start_time": 1797768000,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "777028974",
+          "event_league_id": 1256221,
+          "home_odds": 1.61,
+          "draw_odds": 3.94,
+          "away_odds": 4.335
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72740952",
+          "event_league_id": null,
+          "home_odds": 1.69,
+          "draw_odds": 4.1,
+          "away_odds": 4.2
         }
       ]
     },
@@ -11590,30 +11590,6 @@
       ]
     },
     {
-      "home_team": "Mutondo Stars",
-      "away_team": "Chirundu United",
-      "league": "Zambia Super League",
-      "start_time": 1797771600,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780514798",
-          "event_league_id": 327197,
-          "home_odds": 2.75,
-          "draw_odds": 2.95,
-          "away_odds": 2.38
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:74201416",
-          "event_league_id": null,
-          "home_odds": 2.9,
-          "draw_odds": 2.9,
-          "away_odds": 2.4
-        }
-      ]
-    },
-    {
       "home_team": "Nkwazi",
       "away_team": "Green Buffaloes",
       "league": "Zambia Super League",
@@ -11638,6 +11614,30 @@
       ]
     },
     {
+      "home_team": "Mutondo Stars",
+      "away_team": "Chirundu United",
+      "league": "Zambia Super League",
+      "start_time": 1797771600,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "780514798",
+          "event_league_id": 327197,
+          "home_odds": 2.75,
+          "draw_odds": 2.95,
+          "away_odds": 2.38
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:74201416",
+          "event_league_id": null,
+          "home_odds": 2.9,
+          "draw_odds": 2.9,
+          "away_odds": 2.4
+        }
+      ]
+    },
+    {
       "home_team": "Makeni All Stars",
       "away_team": "MUZA",
       "league": "Zambia Super League",
@@ -11658,6 +11658,30 @@
           "home_odds": 3.6,
           "draw_odds": 2.95,
           "away_odds": 2.05
+        }
+      ]
+    },
+    {
+      "home_team": "Adhyaksa Bekasi",
+      "away_team": "PSIS Semarang",
+      "league": "Indonesia Championship",
+      "start_time": 1797768000,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "780695251",
+          "event_league_id": 2903305,
+          "home_odds": 3.405,
+          "draw_odds": 3.34,
+          "away_odds": 1.94
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:111111114452418",
+          "event_league_id": null,
+          "home_odds": 3.4,
+          "draw_odds": 3.4,
+          "away_odds": 1.96
         }
       ]
     },
@@ -11706,30 +11730,6 @@
           "home_odds": 5.8,
           "draw_odds": 4.1,
           "away_odds": 1.46
-        }
-      ]
-    },
-    {
-      "home_team": "Adhyaksa Bekasi",
-      "away_team": "PSIS Semarang",
-      "league": "Indonesia Championship",
-      "start_time": 1797768000,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780695251",
-          "event_league_id": 2903305,
-          "home_odds": 3.405,
-          "draw_odds": 3.34,
-          "away_odds": 1.94
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:111111114452418",
-          "event_league_id": null,
-          "home_odds": 3.4,
-          "draw_odds": 3.4,
-          "away_odds": 1.96
         }
       ]
     },
