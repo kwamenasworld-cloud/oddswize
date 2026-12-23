@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-23T03:40:40.127405",
+  "last_updated": "2026-12-23T03:44:38.605043",
   "stats": {
-    "total_scraped": 3940,
+    "total_scraped": 3931,
     "matched_events": 460,
     "bookmakers": [
       "SoccaBet Ghana",
@@ -10,7 +10,7 @@
       "Pinnacle",
       "SportyBet Ghana"
     ],
-    "scrape_time_seconds": 35.54175019264221
+    "scrape_time_seconds": 33.49601173400879
   },
   "matches": [
     {
@@ -3279,17 +3279,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3960704",
           "event_league_id": "27737",
-          "home_odds": 3.15,
-          "draw_odds": 3.35,
-          "away_odds": 2.2
+          "home_odds": 3.25,
+          "draw_odds": 3.4,
+          "away_odds": 2.15
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "73093266",
           "event_league_id": null,
-          "home_odds": 3.05,
-          "draw_odds": 3.25,
-          "away_odds": 2.15
+          "home_odds": 3.15,
+          "draw_odds": 3.3,
+          "away_odds": 2.1
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -3303,9 +3303,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:73093266",
           "event_league_id": null,
-          "home_odds": 3.1,
+          "home_odds": 3.25,
           "draw_odds": 3.4,
-          "away_odds": 2.2
+          "away_odds": 2.15
         }
       ]
     },
@@ -7679,9 +7679,9 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4019862",
           "event_league_id": "38098",
-          "home_odds": 2.9,
+          "home_odds": 2.95,
           "draw_odds": 3.6,
-          "away_odds": 2.16
+          "away_odds": 2.12
         },
         {
           "bookmaker": "SportyBet Ghana",
@@ -11390,6 +11390,30 @@
       ]
     },
     {
+      "home_team": "Atletico Madrid (pimchik)",
+      "away_team": "Paris Saint-Germain (Mapiston)",
+      "league": "Esoccer Battle Volta",
+      "start_time": 1798034820,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781855703",
+          "event_league_id": 2764505,
+          "home_odds": 1.87,
+          "draw_odds": 5.0,
+          "away_odds": 2.865
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781855701",
+          "event_league_id": 2764505,
+          "home_odds": 2.865,
+          "draw_odds": 5.0,
+          "away_odds": 1.87
+        }
+      ]
+    },
+    {
       "home_team": "Paris Saint-Germain (Mapiston)",
       "away_team": "Real Madrid (Senya)",
       "league": "Esoccer Battle Volta",
@@ -11410,30 +11434,6 @@
           "home_odds": 2.5,
           "draw_odds": 4.2,
           "away_odds": 2.16
-        }
-      ]
-    },
-    {
-      "home_team": "Paris Saint-Germain (Mapiston)",
-      "away_team": "Atletico Madrid (pimchik)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798037520,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781855701",
-          "event_league_id": 2764505,
-          "home_odds": 2.865,
-          "draw_odds": 5.0,
-          "away_odds": 1.87
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781855703",
-          "event_league_id": 2764505,
-          "home_odds": 1.87,
-          "draw_odds": 5.0,
-          "away_odds": 2.865
         }
       ]
     },
@@ -11606,30 +11606,6 @@
       ]
     },
     {
-      "home_team": "Libertad Loja",
-      "away_team": "Liga Deportiva Universitaria de Quito",
-      "league": "Copa Sudamericana",
-      "start_time": 1803434400,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781480529",
-          "event_league_id": 1528791,
-          "home_odds": 4.54,
-          "draw_odds": 3.815,
-          "away_odds": 1.858
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781493611",
-          "event_league_id": 1528791,
-          "home_odds": 1.83,
-          "draw_odds": 3.805,
-          "away_odds": 4.73
-        }
-      ]
-    },
-    {
       "home_team": "Albion Montevideo",
       "away_team": "Racing Club de Montevideo",
       "league": "Copa Sudamericana",
@@ -11774,98 +11750,146 @@
       ]
     },
     {
-      "home_team": "River Plate (Virtual_10)",
-      "away_team": "Colo-Colo (Virtual_11)",
-      "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798017000,
+      "home_team": "Libertad Loja",
+      "away_team": "Liga Deportiva Universitaria de Quito",
+      "league": "Copa Sudamericana",
+      "start_time": 1803434400,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781795697",
-          "event_league_id": 2876177,
-          "home_odds": 2.13,
-          "draw_odds": 3.7,
-          "away_odds": 2.881
+          "event_id": "781480529",
+          "event_league_id": 1528791,
+          "home_odds": 4.54,
+          "draw_odds": 3.815,
+          "away_odds": 1.858
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798160",
+          "event_id": "781493611",
+          "event_league_id": 1528791,
+          "home_odds": 1.83,
+          "draw_odds": 3.805,
+          "away_odds": 4.73
+        }
+      ]
+    },
+    {
+      "home_team": "Estudiantes (virtual_13)",
+      "away_team": "Sao Paulo (virtual_14)",
+      "league": "Virtual eComp Copa Libertadores",
+      "start_time": 1798054440,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781798911",
           "event_league_id": 2876177,
-          "home_odds": 2.13,
-          "draw_odds": 3.7,
-          "away_odds": 2.881
+          "home_odds": 2.982,
+          "draw_odds": 4.4,
+          "away_odds": 1.89
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781796970",
+          "event_league_id": 2876177,
+          "home_odds": 2.982,
+          "draw_odds": 4.4,
+          "away_odds": 1.89
         }
       ]
     },
     {
       "home_team": "Botafogo (Virtual_12)",
-      "away_team": "Estudiantes (virtual_13)",
+      "away_team": "River Plate (Virtual_10)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798017720,
+      "start_time": 1798051080,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781796278",
+          "event_id": "781798915",
           "event_league_id": 2876177,
-          "home_odds": 2.27,
-          "draw_odds": 3.35,
-          "away_odds": 2.884
+          "home_odds": 2.5,
+          "draw_odds": 3.8,
+          "away_odds": 2.31
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798162",
+          "event_id": "781796974",
           "event_league_id": 2876177,
-          "home_odds": 2.27,
-          "draw_odds": 3.35,
-          "away_odds": 2.884
+          "home_odds": 2.5,
+          "draw_odds": 3.8,
+          "away_odds": 2.31
         }
       ]
     },
     {
-      "home_team": "Sao Paulo (virtual_14)",
-      "away_team": "Flamengo (virtual_15)",
+      "home_team": "River Plate (Virtual_10)",
+      "away_team": "Sao Paulo (virtual_14)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798018440,
+      "start_time": 1798048920,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781796276",
+          "event_id": "781798907",
           "event_league_id": 2876177,
-          "home_odds": 3.135,
-          "draw_odds": 3.55,
-          "away_odds": 2.05
+          "home_odds": 2.2,
+          "draw_odds": 4.5,
+          "away_odds": 2.37
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798166",
+          "event_id": "781796972",
           "event_league_id": 2876177,
-          "home_odds": 3.135,
-          "draw_odds": 3.55,
-          "away_odds": 2.05
+          "home_odds": 2.2,
+          "draw_odds": 4.5,
+          "away_odds": 2.37
         }
       ]
     },
     {
       "home_team": "Penarol (virtual_17)",
-      "away_team": "Botafogo (Virtual_12)",
+      "away_team": "River Plate (Virtual_10)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798019880,
+      "start_time": 1798055880,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781796960",
+          "event_id": "781798913",
           "event_league_id": 2876177,
-          "home_odds": 1.92,
-          "draw_odds": 3.3,
-          "away_odds": 3.745
+          "home_odds": 1.82,
+          "draw_odds": 3.55,
+          "away_odds": 3.925
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798164",
+          "event_id": "781796982",
           "event_league_id": 2876177,
-          "home_odds": 1.92,
-          "draw_odds": 3.3,
-          "away_odds": 3.745
+          "home_odds": 1.82,
+          "draw_odds": 3.55,
+          "away_odds": 3.925
+        }
+      ]
+    },
+    {
+      "home_team": "Botafogo (Virtual_12)",
+      "away_team": "Barcelona Sporting Club (virtual_16)",
+      "league": "Virtual eComp Copa Libertadores",
+      "start_time": 1798053720,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781798909",
+          "event_league_id": 2876177,
+          "home_odds": 2.33,
+          "draw_odds": 3.2,
+          "away_odds": 2.846
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781796966",
+          "event_league_id": 2876177,
+          "home_odds": 2.33,
+          "draw_odds": 3.2,
+          "away_odds": 2.846
         }
       ]
     },
@@ -11873,11 +11897,11 @@
       "home_team": "Estudiantes (virtual_13)",
       "away_team": "Barcelona Sporting Club (virtual_16)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798019160,
+      "start_time": 1798046760,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781796962",
+          "event_id": "781798158",
           "event_league_id": 2876177,
           "home_odds": 2.989,
           "draw_odds": 3.2,
@@ -11885,7 +11909,7 @@
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798158",
+          "event_id": "781796962",
           "event_league_id": 2876177,
           "home_odds": 2.989,
           "draw_odds": 3.2,
@@ -11897,16 +11921,8 @@
       "home_team": "Barcelona Sporting Club (virtual_16)",
       "away_team": "Colo-Colo (Virtual_11)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798027560,
+      "start_time": 1798055160,
       "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781796976",
-          "event_league_id": 2876177,
-          "home_odds": 1.97,
-          "draw_odds": 3.0,
-          "away_odds": 4.05
-        },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "781798922",
@@ -11914,101 +11930,85 @@
           "home_odds": 1.97,
           "draw_odds": 3.0,
           "away_odds": 4.05
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781796976",
+          "event_league_id": 2876177,
+          "home_odds": 1.97,
+          "draw_odds": 3.0,
+          "away_odds": 4.05
         }
       ]
     },
     {
-      "home_team": "Botafogo (Virtual_12)",
-      "away_team": "Barcelona Sporting Club (virtual_16)",
+      "home_team": "River Plate (Virtual_10)",
+      "away_team": "Estudiantes (virtual_13)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798026120,
+      "start_time": 1798053000,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781796966",
+          "event_id": "781798917",
           "event_league_id": 2876177,
-          "home_odds": 2.33,
-          "draw_odds": 3.2,
-          "away_odds": 2.846
+          "home_odds": 2.07,
+          "draw_odds": 4.4,
+          "away_odds": 2.672
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798909",
+          "event_id": "781796978",
           "event_league_id": 2876177,
-          "home_odds": 2.33,
-          "draw_odds": 3.2,
-          "away_odds": 2.846
+          "home_odds": 2.07,
+          "draw_odds": 4.4,
+          "away_odds": 2.672
         }
       ]
     },
     {
       "home_team": "Penarol (virtual_17)",
-      "away_team": "River Plate (Virtual_10)",
+      "away_team": "Botafogo (Virtual_12)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798028280,
+      "start_time": 1798047480,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781796982",
+          "event_id": "781798164",
           "event_league_id": 2876177,
-          "home_odds": 1.82,
-          "draw_odds": 3.55,
-          "away_odds": 3.925
+          "home_odds": 1.92,
+          "draw_odds": 3.3,
+          "away_odds": 3.745
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798913",
+          "event_id": "781796960",
           "event_league_id": 2876177,
-          "home_odds": 1.82,
-          "draw_odds": 3.55,
-          "away_odds": 3.925
+          "home_odds": 1.92,
+          "draw_odds": 3.3,
+          "away_odds": 3.745
         }
       ]
     },
     {
-      "home_team": "Flamengo (virtual_15)",
-      "away_team": "Barcelona Sporting Club (virtual_16)",
+      "home_team": "Colo-Colo (Virtual_11)",
+      "away_team": "Estudiantes (virtual_13)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798021800,
+      "start_time": 1798049640,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781796968",
+          "event_id": "781798920",
           "event_league_id": 2876177,
-          "home_odds": 2.3,
-          "draw_odds": 3.75,
-          "away_odds": 2.5
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781798168",
-          "event_league_id": 2876177,
-          "home_odds": 2.3,
-          "draw_odds": 3.75,
-          "away_odds": 2.5
-        }
-      ]
-    },
-    {
-      "home_team": "Estudiantes (virtual_13)",
-      "away_team": "Sao Paulo (virtual_14)",
-      "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798026840,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781796970",
-          "event_league_id": 2876177,
-          "home_odds": 2.982,
-          "draw_odds": 4.4,
+          "home_odds": 3.435,
+          "draw_odds": 3.7,
           "away_odds": 1.89
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798911",
+          "event_id": "781796980",
           "event_league_id": 2876177,
-          "home_odds": 2.982,
-          "draw_odds": 4.4,
+          "home_odds": 3.435,
+          "draw_odds": 3.7,
           "away_odds": 1.89
         }
       ]
@@ -12017,16 +12017,8 @@
       "home_team": "Sao Paulo (virtual_14)",
       "away_team": "Botafogo (Virtual_12)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798023960,
+      "start_time": 1798050360,
       "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781796964",
-          "event_league_id": 2876177,
-          "home_odds": 2.838,
-          "draw_odds": 3.55,
-          "away_odds": 2.19
-        },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "781798924",
@@ -12034,102 +12026,158 @@
           "home_odds": 2.838,
           "draw_odds": 3.55,
           "away_odds": 2.19
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781796964",
+          "event_league_id": 2876177,
+          "home_odds": 2.838,
+          "draw_odds": 3.55,
+          "away_odds": 2.19
         }
       ]
     },
     {
-      "home_team": "Colo-Colo (Virtual_11)",
-      "away_team": "Estudiantes (virtual_13)",
+      "home_team": "Flamengo (virtual_15)",
+      "away_team": "Barcelona Sporting Club (virtual_16)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798023240,
+      "start_time": 1798048200,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781796980",
+          "event_id": "781798168",
           "event_league_id": 2876177,
-          "home_odds": 3.435,
-          "draw_odds": 3.7,
-          "away_odds": 1.89
+          "home_odds": 2.3,
+          "draw_odds": 3.75,
+          "away_odds": 2.5
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798920",
+          "event_id": "781796968",
           "event_league_id": 2876177,
-          "home_odds": 3.435,
-          "draw_odds": 3.7,
-          "away_odds": 1.89
+          "home_odds": 2.3,
+          "draw_odds": 3.75,
+          "away_odds": 2.5
         }
       ]
     },
     {
       "home_team": "Botafogo (Virtual_12)",
-      "away_team": "River Plate (Virtual_10)",
-      "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798024680,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781796974",
-          "event_league_id": 2876177,
-          "home_odds": 2.5,
-          "draw_odds": 3.8,
-          "away_odds": 2.31
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781798915",
-          "event_league_id": 2876177,
-          "home_odds": 2.5,
-          "draw_odds": 3.8,
-          "away_odds": 2.31
-        }
-      ]
-    },
-    {
-      "home_team": "River Plate (Virtual_10)",
       "away_team": "Estudiantes (virtual_13)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798025400,
+      "start_time": 1798045320,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781796978",
+          "event_id": "781798162",
           "event_league_id": 2876177,
-          "home_odds": 2.07,
-          "draw_odds": 4.4,
-          "away_odds": 2.672
+          "home_odds": 2.27,
+          "draw_odds": 3.35,
+          "away_odds": 2.884
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798917",
+          "event_id": "781796278",
           "event_league_id": 2876177,
-          "home_odds": 2.07,
-          "draw_odds": 4.4,
-          "away_odds": 2.672
+          "home_odds": 2.27,
+          "draw_odds": 3.35,
+          "away_odds": 2.884
         }
       ]
     },
     {
       "home_team": "River Plate (Virtual_10)",
-      "away_team": "Sao Paulo (virtual_14)",
+      "away_team": "Colo-Colo (Virtual_11)",
       "league": "Virtual eComp Copa Libertadores",
-      "start_time": 1798022520,
+      "start_time": 1798044600,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781796972",
+          "event_id": "781798160",
           "event_league_id": 2876177,
-          "home_odds": 2.2,
-          "draw_odds": 4.5,
-          "away_odds": 2.37
+          "home_odds": 2.13,
+          "draw_odds": 3.7,
+          "away_odds": 2.881
         },
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798907",
+          "event_id": "781795697",
           "event_league_id": 2876177,
-          "home_odds": 2.2,
-          "draw_odds": 4.5,
-          "away_odds": 2.37
+          "home_odds": 2.13,
+          "draw_odds": 3.7,
+          "away_odds": 2.881
+        }
+      ]
+    },
+    {
+      "home_team": "Sao Paulo (virtual_14)",
+      "away_team": "Flamengo (virtual_15)",
+      "league": "Virtual eComp Copa Libertadores",
+      "start_time": 1798046040,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781798166",
+          "event_league_id": 2876177,
+          "home_odds": 3.135,
+          "draw_odds": 3.55,
+          "away_odds": 2.05
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781796276",
+          "event_league_id": 2876177,
+          "home_odds": 3.135,
+          "draw_odds": 3.55,
+          "away_odds": 2.05
+        }
+      ]
+    },
+    {
+      "home_team": "Boreham Wood",
+      "away_team": "Wealdstone",
+      "league": "England National League",
+      "start_time": 1798297200,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "780976501",
+          "event_league_id": 1256221,
+          "home_odds": 1.27,
+          "draw_odds": 5.3,
+          "away_odds": 7.75
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72740962",
+          "event_league_id": null,
+          "home_odds": 1.33,
+          "draw_odds": 5.5,
+          "away_odds": 6.9
+        }
+      ]
+    },
+    {
+      "home_team": "Yeovil Town",
+      "away_team": "Sutton United",
+      "league": "England National League",
+      "start_time": 1798297200,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "780965121",
+          "event_league_id": 1256221,
+          "home_odds": 2.02,
+          "draw_odds": 3.34,
+          "away_odds": 3.215
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72740980",
+          "event_league_id": null,
+          "home_odds": 2.05,
+          "draw_odds": 3.4,
+          "away_odds": 3.3
         }
       ]
     },
@@ -12178,30 +12226,6 @@
           "home_odds": 2.45,
           "draw_odds": 3.6,
           "away_odds": 2.5
-        }
-      ]
-    },
-    {
-      "home_team": "Boreham Wood",
-      "away_team": "Wealdstone",
-      "league": "England National League",
-      "start_time": 1798297200,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780976501",
-          "event_league_id": 1256221,
-          "home_odds": 1.27,
-          "draw_odds": 5.3,
-          "away_odds": 7.75
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72740962",
-          "event_league_id": null,
-          "home_odds": 1.33,
-          "draw_odds": 5.5,
-          "away_odds": 6.9
         }
       ]
     },
@@ -12370,30 +12394,6 @@
           "home_odds": 2.75,
           "draw_odds": 3.6,
           "away_odds": 2.3
-        }
-      ]
-    },
-    {
-      "home_team": "Yeovil Town",
-      "away_team": "Sutton United",
-      "league": "England National League",
-      "start_time": 1798297200,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780965121",
-          "event_league_id": 1256221,
-          "home_odds": 2.02,
-          "draw_odds": 3.34,
-          "away_odds": 3.215
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72740980",
-          "event_league_id": null,
-          "home_odds": 2.05,
-          "draw_odds": 3.4,
-          "away_odds": 3.3
         }
       ]
     },
@@ -12614,30 +12614,6 @@
       ]
     },
     {
-      "home_team": "Tigres de la UANL",
-      "away_team": "Santos Laguna",
-      "league": "Mexico Liga MX",
-      "start_time": 1799542800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781485060",
-          "event_league_id": 2306111,
-          "home_odds": 1.81,
-          "draw_odds": 3.76,
-          "away_odds": 3.83
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77839486",
-          "event_league_id": null,
-          "home_odds": 1.78,
-          "draw_odds": 3.8,
-          "away_odds": 4.1
-        }
-      ]
-    },
-    {
       "home_team": "Deportivo Toluca",
       "away_team": "Puebla",
       "league": "Mexico Liga MX",
@@ -12658,6 +12634,30 @@
           "home_odds": 1.28,
           "draw_odds": 5.4,
           "away_odds": 9.4
+        }
+      ]
+    },
+    {
+      "home_team": "Tigres de la UANL",
+      "away_team": "Santos Laguna",
+      "league": "Mexico Liga MX",
+      "start_time": 1799542800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781485060",
+          "event_league_id": 2306111,
+          "home_odds": 1.81,
+          "draw_odds": 3.76,
+          "away_odds": 3.83
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77839486",
+          "event_league_id": null,
+          "home_odds": 1.78,
+          "draw_odds": 3.8,
+          "away_odds": 4.1
         }
       ]
     },
@@ -12950,6 +12950,54 @@
       ]
     },
     {
+      "home_team": "Glenavon",
+      "away_team": "Annagh United",
+      "league": "Northern Ireland Championship",
+      "start_time": 1798297200,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781753112",
+          "event_league_id": 310027,
+          "home_odds": 1.47,
+          "draw_odds": 4.15,
+          "away_odds": 5.33
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72347102",
+          "event_league_id": null,
+          "home_odds": 1.53,
+          "draw_odds": 4.1,
+          "away_odds": 4.7
+        }
+      ]
+    },
+    {
+      "home_team": "Ballinamallard United",
+      "away_team": "Moyola Park",
+      "league": "Northern Ireland Championship",
+      "start_time": 1798293600,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781746915",
+          "event_league_id": 310027,
+          "home_odds": 2.13,
+          "draw_odds": 3.35,
+          "away_odds": 2.934
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72347098",
+          "event_league_id": null,
+          "home_odds": 2.05,
+          "draw_odds": 3.4,
+          "away_odds": 2.95
+        }
+      ]
+    },
+    {
       "home_team": "Armagh City",
       "away_team": "Loughgall",
       "league": "Northern Ireland Championship",
@@ -12970,6 +13018,30 @@
           "home_odds": 5.0,
           "draw_odds": 4.1,
           "away_odds": 1.5
+        }
+      ]
+    },
+    {
+      "home_team": "Dundela",
+      "away_team": "Harland & Wolff Welders",
+      "league": "Northern Ireland Championship",
+      "start_time": 1798383600,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781746912",
+          "event_league_id": 310027,
+          "home_odds": 2.49,
+          "draw_odds": 3.52,
+          "away_odds": 2.29
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72347100",
+          "event_league_id": null,
+          "home_odds": 2.65,
+          "draw_odds": 3.7,
+          "away_odds": 2.15
         }
       ]
     },
@@ -13022,54 +13094,6 @@
       ]
     },
     {
-      "home_team": "Glenavon",
-      "away_team": "Annagh United",
-      "league": "Northern Ireland Championship",
-      "start_time": 1798297200,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781753112",
-          "event_league_id": 310027,
-          "home_odds": 1.47,
-          "draw_odds": 4.15,
-          "away_odds": 5.33
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72347102",
-          "event_league_id": null,
-          "home_odds": 1.53,
-          "draw_odds": 4.1,
-          "away_odds": 4.7
-        }
-      ]
-    },
-    {
-      "home_team": "Ballinamallard United",
-      "away_team": "Moyola Park",
-      "league": "Northern Ireland Championship",
-      "start_time": 1798293600,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781746915",
-          "event_league_id": 310027,
-          "home_odds": 2.13,
-          "draw_odds": 3.35,
-          "away_odds": 2.934
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72347098",
-          "event_league_id": null,
-          "home_odds": 2.05,
-          "draw_odds": 3.4,
-          "away_odds": 2.95
-        }
-      ]
-    },
-    {
       "home_team": "Warrenpoint Town",
       "away_team": "Newry City AFC",
       "league": "Northern Ireland Championship",
@@ -13114,30 +13138,6 @@
           "home_odds": 1.36,
           "draw_odds": 4.5,
           "away_odds": 6.5
-        }
-      ]
-    },
-    {
-      "home_team": "Dundela",
-      "away_team": "Harland & Wolff Welders",
-      "league": "Northern Ireland Championship",
-      "start_time": 1798383600,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781746912",
-          "event_league_id": 310027,
-          "home_odds": 2.49,
-          "draw_odds": 3.52,
-          "away_odds": 2.29
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72347100",
-          "event_league_id": null,
-          "home_odds": 2.65,
-          "draw_odds": 3.7,
-          "away_odds": 2.15
         }
       ]
     },
@@ -13214,26 +13214,74 @@
       ]
     },
     {
-      "home_team": "Spain (virtual_14)",
-      "away_team": "Portugal (virtual_15)",
-      "league": "Virtual eComp International",
-      "start_time": 1798041840,
+      "home_team": "Holstein",
+      "away_team": "VfB Stuttgart",
+      "league": "Germany DFB Pokal",
+      "start_time": 1802202300,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781798172",
-          "event_league_id": 2834158,
-          "home_odds": 2.1,
-          "draw_odds": 4.4,
-          "away_odds": 2.58
+          "event_id": "780567921",
+          "event_league_id": 119235,
+          "home_odds": 5.8,
+          "draw_odds": 4.9,
+          "away_odds": 1.5
         },
         {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:76511994",
+          "event_league_id": null,
+          "home_odds": 5.5,
+          "draw_odds": 4.67,
+          "away_odds": 1.51
+        }
+      ]
+    },
+    {
+      "home_team": "Augsburg",
+      "away_team": "Bayern Munich",
+      "league": "Germany DFB Pokal",
+      "start_time": 1801683900,
+      "odds": [
+        {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781795058",
-          "event_league_id": 2834158,
-          "home_odds": 2.1,
-          "draw_odds": 4.4,
-          "away_odds": 2.58
+          "event_id": "780567924",
+          "event_league_id": 119235,
+          "home_odds": 6.15,
+          "draw_odds": 5.35,
+          "away_odds": 1.44
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:76511990",
+          "event_league_id": null,
+          "home_odds": 5.88,
+          "draw_odds": 5.06,
+          "away_odds": 1.44
+        }
+      ]
+    },
+    {
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "Freiburg",
+      "league": "Germany DFB Pokal",
+      "start_time": 1801597500,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "780568386",
+          "event_league_id": 119235,
+          "home_odds": 2.39,
+          "draw_odds": 3.95,
+          "away_odds": 2.67
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:76511996",
+          "event_league_id": null,
+          "home_odds": 2.4,
+          "draw_odds": 3.64,
+          "away_odds": 2.71
         }
       ]
     },
@@ -13258,6 +13306,30 @@
           "home_odds": 3.17,
           "draw_odds": 4.7,
           "away_odds": 1.78
+        }
+      ]
+    },
+    {
+      "home_team": "Spain (virtual_14)",
+      "away_team": "Portugal (virtual_15)",
+      "league": "Virtual eComp International",
+      "start_time": 1798041840,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781798172",
+          "event_league_id": 2834158,
+          "home_odds": 2.1,
+          "draw_odds": 4.4,
+          "away_odds": 2.58
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781795058",
+          "event_league_id": 2834158,
+          "home_odds": 2.1,
+          "draw_odds": 4.4,
+          "away_odds": 2.58
         }
       ]
     },
@@ -13334,74 +13406,26 @@
       ]
     },
     {
-      "home_team": "Holstein",
-      "away_team": "VfB Stuttgart",
-      "league": "Germany DFB Pokal",
-      "start_time": 1802202300,
+      "home_team": "Red Arrows",
+      "away_team": "Kabwe Warriors",
+      "league": "Zambia Super League",
+      "start_time": 1798030800,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "780567921",
-          "event_league_id": 119235,
-          "home_odds": 5.8,
-          "draw_odds": 4.9,
-          "away_odds": 1.5
+          "event_id": "781797870",
+          "event_league_id": 327197,
+          "home_odds": 1.747,
+          "draw_odds": 3.08,
+          "away_odds": 4.74
         },
         {
           "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:76511994",
+          "event_id": "sr:match:78065794",
           "event_league_id": null,
-          "home_odds": 5.5,
-          "draw_odds": 4.67,
-          "away_odds": 1.51
-        }
-      ]
-    },
-    {
-      "home_team": "Augsburg",
-      "away_team": "Bayern Munich",
-      "league": "Germany DFB Pokal",
-      "start_time": 1801683900,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780567924",
-          "event_league_id": 119235,
-          "home_odds": 6.15,
-          "draw_odds": 5.35,
-          "away_odds": 1.44
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:76511990",
-          "event_league_id": null,
-          "home_odds": 5.88,
-          "draw_odds": 5.06,
-          "away_odds": 1.44
-        }
-      ]
-    },
-    {
-      "home_team": "Eintracht Frankfurt",
-      "away_team": "Freiburg",
-      "league": "Germany DFB Pokal",
-      "start_time": 1801597500,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780568386",
-          "event_league_id": 119235,
-          "home_odds": 2.39,
-          "draw_odds": 3.95,
-          "away_odds": 2.67
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:76511996",
-          "event_league_id": null,
-          "home_odds": 2.4,
-          "draw_odds": 3.64,
-          "away_odds": 2.71
+          "home_odds": 1.76,
+          "draw_odds": 3.2,
+          "away_odds": 4.6
         }
       ]
     },
@@ -13426,30 +13450,6 @@
           "home_odds": 3.6,
           "draw_odds": 3.1,
           "away_odds": 2.0
-        }
-      ]
-    },
-    {
-      "home_team": "Red Arrows",
-      "away_team": "Kabwe Warriors",
-      "league": "Zambia Super League",
-      "start_time": 1798030800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781797870",
-          "event_league_id": 327197,
-          "home_odds": 1.747,
-          "draw_odds": 3.08,
-          "away_odds": 4.74
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:78065794",
-          "event_league_id": null,
-          "home_odds": 1.76,
-          "draw_odds": 3.2,
-          "away_odds": 4.6
         }
       ]
     }
