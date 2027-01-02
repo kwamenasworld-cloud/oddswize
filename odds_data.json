@@ -1,8 +1,8 @@
 {
-  "last_updated": "2027-01-02T16:51:43.319791",
+  "last_updated": "2027-01-02T21:17:03.668453",
   "stats": {
-    "total_scraped": 3759,
-    "matched_events": 364,
+    "total_scraped": 3685,
+    "matched_events": 366,
     "bookmakers": [
       "SoccaBet Ghana",
       "Betway Ghana",
@@ -10,529 +10,9 @@
       "Pinnacle",
       "SportyBet Ghana"
     ],
-    "scrape_time_seconds": 28.797152042388916
+    "scrape_time_seconds": 28.685338497161865
   },
   "matches": [
-    {
-      "home_team": "Bournemouth",
-      "away_team": "Aston Villa",
-      "league": "Premier League",
-      "start_time": 1798911000,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3993848",
-          "event_league_id": "27632",
-          "home_odds": 2.3,
-          "draw_odds": 3.25,
-          "away_odds": 3.15
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221558",
-          "event_league_id": null,
-          "home_odds": 2.31,
-          "draw_odds": 3.75,
-          "away_odds": 2.8
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780615856",
-          "event_league_id": 88637,
-          "home_odds": 2.286,
-          "draw_odds": 3.695,
-          "away_odds": 3.25
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221558",
-          "event_league_id": null,
-          "home_odds": 2.29,
-          "draw_odds": 3.78,
-          "away_odds": 3.15
-        }
-      ]
-    },
-    {
-      "home_team": "Chelsea",
-      "away_team": "Newcastle Utd.",
-      "league": "Premier League",
-      "start_time": 1798984800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3993849",
-          "event_league_id": "27632",
-          "home_odds": 1.83,
-          "draw_odds": 3.85,
-          "away_odds": 3.95
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221564",
-          "event_league_id": null,
-          "home_odds": 1.73,
-          "draw_odds": 4.1,
-          "away_odds": 4.2
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "782717557",
-          "event_league_id": 88637,
-          "home_odds": 1.849,
-          "draw_odds": 4.215,
-          "away_odds": 4.215
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221564",
-          "event_league_id": null,
-          "home_odds": 1.82,
-          "draw_odds": 4.19,
-          "away_odds": 4.32
-        }
-      ]
-    },
-    {
-      "home_team": "Man. City",
-      "away_team": "Tottenham Hotspur",
-      "league": "Premier League",
-      "start_time": 1798993800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3993850",
-          "event_league_id": "27632",
-          "home_odds": 1.76,
-          "draw_odds": 3.8,
-          "away_odds": 4.4
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221570",
-          "event_league_id": null,
-          "home_odds": 1.63,
-          "draw_odds": 4.2,
-          "away_odds": 4.8
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "782719354",
-          "event_league_id": 88637,
-          "home_odds": 1.736,
-          "draw_odds": 4.31,
-          "away_odds": 4.82
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221570",
-          "event_league_id": null,
-          "home_odds": 1.74,
-          "draw_odds": 4.23,
-          "away_odds": 4.79
-        }
-      ]
-    },
-    {
-      "home_team": "Arsenal",
-      "away_team": "Brentford",
-      "league": "Premier League",
-      "start_time": 1799177400,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4007173",
-          "event_league_id": "27632",
-          "home_odds": 1.55,
-          "draw_odds": 4.4,
-          "away_odds": 5.4
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221576",
-          "event_league_id": null,
-          "home_odds": 1.52,
-          "draw_odds": 4.3,
-          "away_odds": 5.2
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783724710",
-          "event_league_id": 88637,
-          "home_odds": 1.582,
-          "draw_odds": 4.675,
-          "away_odds": 5.9
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221576",
-          "event_league_id": null,
-          "home_odds": 1.57,
-          "draw_odds": 4.57,
-          "away_odds": 5.69
-        }
-      ]
-    },
-    {
-      "home_team": "Brighton",
-      "away_team": "Bournemouth",
-      "league": "Premier League",
-      "start_time": 1799177400,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4007174",
-          "event_league_id": "27632",
-          "home_odds": 1.72,
-          "draw_odds": 4.0,
-          "away_odds": 4.4
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221578",
-          "event_league_id": null,
-          "home_odds": 1.7,
-          "draw_odds": 3.9,
-          "away_odds": 4.3
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783724725",
-          "event_league_id": 88637,
-          "home_odds": 1.765,
-          "draw_odds": 4.31,
-          "away_odds": 4.615
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221578",
-          "event_league_id": null,
-          "home_odds": 1.76,
-          "draw_odds": 4.16,
-          "away_odds": 4.53
-        }
-      ]
-    },
-    {
-      "home_team": "Everton",
-      "away_team": "Aston Villa",
-      "league": "Premier League",
-      "start_time": 1799177400,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4007175",
-          "event_league_id": "27632",
-          "home_odds": 3.05,
-          "draw_odds": 3.55,
-          "away_odds": 2.24
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221582",
-          "event_league_id": null,
-          "home_odds": 2.95,
-          "draw_odds": 3.45,
-          "away_odds": 2.2
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783724722",
-          "event_league_id": 88637,
-          "home_odds": 3.1,
-          "draw_odds": 3.675,
-          "away_odds": 2.374
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221582",
-          "event_league_id": null,
-          "home_odds": 3.13,
-          "draw_odds": 3.64,
-          "away_odds": 2.3
-        }
-      ]
-    },
-    {
-      "home_team": "Nott.Forest",
-      "away_team": "Hull City",
-      "league": "England. Premier League",
-      "start_time": 1799177400,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4007176",
-          "event_league_id": "27632",
-          "home_odds": 1.61,
-          "draw_odds": 3.95,
-          "away_odds": 5.4
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221592",
-          "event_league_id": null,
-          "home_odds": 1.59,
-          "draw_odds": 3.85,
-          "away_odds": 5.2
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783724731",
-          "event_league_id": 88637,
-          "home_odds": 1.686,
-          "draw_odds": 4.16,
-          "away_odds": 5.49
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221592",
-          "event_league_id": null,
-          "home_odds": 1.64,
-          "draw_odds": 4.12,
-          "away_odds": 5.61
-        }
-      ]
-    },
-    {
-      "home_team": "Sunderland AFC",
-      "away_team": "Liverpool",
-      "league": "Premier League",
-      "start_time": 1799180100,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4007177",
-          "event_league_id": "27632",
-          "home_odds": 5.0,
-          "draw_odds": 4.1,
-          "away_odds": 1.64
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221594",
-          "event_league_id": null,
-          "home_odds": 4.8,
-          "draw_odds": 3.95,
-          "away_odds": 1.61
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783724728",
-          "event_league_id": 88637,
-          "home_odds": 4.88,
-          "draw_odds": 4.26,
-          "away_odds": 1.736
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221594",
-          "event_league_id": null,
-          "home_odds": 5.19,
-          "draw_odds": 4.21,
-          "away_odds": 1.67
-        }
-      ]
-    },
-    {
-      "home_team": "Crystal Palace",
-      "away_team": "Chelsea",
-      "league": "Premier League",
-      "start_time": 1799263800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4007178",
-          "event_league_id": "27632",
-          "home_odds": 4.1,
-          "draw_odds": 3.85,
-          "away_odds": 1.79
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221580",
-          "event_league_id": null,
-          "home_odds": 4,
-          "draw_odds": 3.75,
-          "away_odds": 1.77
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783724713",
-          "event_league_id": 88637,
-          "home_odds": 4.41,
-          "draw_odds": 4.04,
-          "away_odds": 1.847
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221580",
-          "event_league_id": null,
-          "home_odds": 4.22,
-          "draw_odds": 3.96,
-          "away_odds": 1.82
-        }
-      ]
-    },
-    {
-      "home_team": "Fulham",
-      "away_team": "Tottenham Hotspur",
-      "league": "Premier League",
-      "start_time": 1799263800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4007179",
-          "event_league_id": "27632",
-          "home_odds": 3.45,
-          "draw_odds": 3.5,
-          "away_odds": 2.07
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221584",
-          "event_league_id": null,
-          "home_odds": 3.35,
-          "draw_odds": 3.4,
-          "away_odds": 2.04
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783725166",
-          "event_league_id": 88637,
-          "home_odds": 3.555,
-          "draw_odds": 3.695,
-          "away_odds": 2.157
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221584",
-          "event_league_id": null,
-          "home_odds": 3.51,
-          "draw_odds": 3.57,
-          "away_odds": 2.1
-        }
-      ]
-    },
-    {
-      "home_team": "Ipswich Town",
-      "away_team": "Coventry City",
-      "league": "Championship",
-      "start_time": 1799263800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4007180",
-          "event_league_id": "27632",
-          "home_odds": 2.23,
-          "draw_odds": 3.5,
-          "away_odds": 3.05
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221586",
-          "event_league_id": null,
-          "home_odds": 2.2,
-          "draw_odds": 3.4,
-          "away_odds": 3
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783724716",
-          "event_league_id": 88637,
-          "home_odds": 2.303,
-          "draw_odds": 3.66,
-          "away_odds": 3.245
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221586",
-          "event_league_id": null,
-          "home_odds": 2.27,
-          "draw_odds": 3.57,
-          "away_odds": 3.13
-        }
-      ]
-    },
-    {
-      "home_team": "Leeds United",
-      "away_team": "Man. City",
-      "league": "Premier League",
-      "start_time": 1799266500,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4007181",
-          "event_league_id": "27632",
-          "home_odds": 3.05,
-          "draw_odds": 3.6,
-          "away_odds": 2.21
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221588",
-          "event_league_id": null,
-          "home_odds": 3,
-          "draw_odds": 3.5,
-          "away_odds": 2.17
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783724719",
-          "event_league_id": 88637,
-          "home_odds": 3.235,
-          "draw_odds": 3.735,
-          "away_odds": 2.28
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221588",
-          "event_league_id": null,
-          "home_odds": 3.11,
-          "draw_odds": 3.66,
-          "away_odds": 2.25
-        }
-      ]
-    },
-    {
-      "home_team": "Man. United",
-      "away_team": "Newcastle Utd.",
-      "league": "Premier League",
-      "start_time": 1799352000,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4007182",
-          "event_league_id": "27632",
-          "home_odds": 1.96,
-          "draw_odds": 3.85,
-          "away_odds": 3.45
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72221590",
-          "event_league_id": null,
-          "home_odds": 1.93,
-          "draw_odds": 3.8,
-          "away_odds": 3.35
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783815888",
-          "event_league_id": 88637,
-          "home_odds": 2.116,
-          "draw_odds": 3.925,
-          "away_odds": 3.47
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72221590",
-          "event_league_id": null,
-          "home_odds": 1.99,
-          "draw_odds": 3.95,
-          "away_odds": 3.51
-        }
-      ]
-    },
     {
       "home_team": "Chelsea",
       "away_team": "Sunderland AFC",
@@ -623,17 +103,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4041619",
           "event_league_id": "27632",
-          "home_odds": 1.52,
+          "home_odds": 1.53,
           "draw_odds": 4.4,
-          "away_odds": 5.8
+          "away_odds": 5.6
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72221610",
           "event_league_id": null,
-          "home_odds": 1.49,
+          "home_odds": 1.51,
           "draw_odds": 4.3,
-          "away_odds": 5.6
+          "away_odds": 5.4
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -647,9 +127,729 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72221610",
           "event_league_id": null,
+          "home_odds": 1.55,
+          "draw_odds": 4.53,
+          "away_odds": 5.82
+        }
+      ]
+    },
+    {
+      "home_team": "Chelsea",
+      "away_team": "Newcastle Utd.",
+      "league": "Premier League",
+      "start_time": 1798984800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "3993849",
+          "event_league_id": "27632",
+          "home_odds": 1.84,
+          "draw_odds": 3.8,
+          "away_odds": 3.95
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221564",
+          "event_league_id": null,
+          "home_odds": 1.74,
+          "draw_odds": 4.1,
+          "away_odds": 4.2
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "782717557",
+          "event_league_id": 88637,
+          "home_odds": 1.849,
+          "draw_odds": 4.215,
+          "away_odds": 4.215
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221564",
+          "event_league_id": null,
+          "home_odds": 1.83,
+          "draw_odds": 4.15,
+          "away_odds": 4.29
+        }
+      ]
+    },
+    {
+      "home_team": "Man. City",
+      "away_team": "Tottenham Hotspur",
+      "league": "Premier League",
+      "start_time": 1798993800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "3993850",
+          "event_league_id": "27632",
+          "home_odds": 1.74,
+          "draw_odds": 3.8,
+          "away_odds": 4.5
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221570",
+          "event_league_id": null,
+          "home_odds": 1.62,
+          "draw_odds": 4.3,
+          "away_odds": 4.8
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "782719354",
+          "event_league_id": 88637,
+          "home_odds": 1.736,
+          "draw_odds": 4.31,
+          "away_odds": 4.82
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221570",
+          "event_league_id": null,
+          "home_odds": 1.72,
+          "draw_odds": 4.29,
+          "away_odds": 4.86
+        }
+      ]
+    },
+    {
+      "home_team": "Arsenal",
+      "away_team": "Brentford",
+      "league": "Premier League",
+      "start_time": 1799177400,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4007173",
+          "event_league_id": "27632",
+          "home_odds": 1.51,
+          "draw_odds": 4.6,
+          "away_odds": 5.8
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221576",
+          "event_league_id": null,
+          "home_odds": 1.47,
+          "draw_odds": 4.5,
+          "away_odds": 5.6
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783724710",
+          "event_league_id": 88637,
+          "home_odds": 1.551,
+          "draw_odds": 4.775,
+          "away_odds": 6.21
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221576",
+          "event_league_id": null,
           "home_odds": 1.53,
-          "draw_odds": 4.54,
+          "draw_odds": 4.79,
           "away_odds": 6.0
+        }
+      ]
+    },
+    {
+      "home_team": "Brighton",
+      "away_team": "Bournemouth",
+      "league": "Premier League",
+      "start_time": 1799177400,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4007174",
+          "event_league_id": "27632",
+          "home_odds": 1.72,
+          "draw_odds": 4.0,
+          "away_odds": 4.4
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221578",
+          "event_league_id": null,
+          "home_odds": 1.69,
+          "draw_odds": 3.9,
+          "away_odds": 4.3
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783724725",
+          "event_league_id": 88637,
+          "home_odds": 1.765,
+          "draw_odds": 4.31,
+          "away_odds": 4.615
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221578",
+          "event_league_id": null,
+          "home_odds": 1.76,
+          "draw_odds": 4.16,
+          "away_odds": 4.54
+        }
+      ]
+    },
+    {
+      "home_team": "Everton",
+      "away_team": "Aston Villa",
+      "league": "Premier League",
+      "start_time": 1799177400,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4007175",
+          "event_league_id": "27632",
+          "home_odds": 3.25,
+          "draw_odds": 3.55,
+          "away_odds": 2.13
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221582",
+          "event_league_id": null,
+          "home_odds": 3.2,
+          "draw_odds": 3.5,
+          "away_odds": 2.09
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783724722",
+          "event_league_id": 88637,
+          "home_odds": 3.285,
+          "draw_odds": 3.72,
+          "away_odds": 2.261
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221582",
+          "event_league_id": null,
+          "home_odds": 3.33,
+          "draw_odds": 3.67,
+          "away_odds": 2.19
+        }
+      ]
+    },
+    {
+      "home_team": "Nott.Forest",
+      "away_team": "Hull City",
+      "league": "England. Premier League",
+      "start_time": 1799177400,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4007176",
+          "event_league_id": "27632",
+          "home_odds": 1.62,
+          "draw_odds": 3.95,
+          "away_odds": 5.4
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221592",
+          "event_league_id": null,
+          "home_odds": 1.59,
+          "draw_odds": 3.85,
+          "away_odds": 5.2
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783724731",
+          "event_league_id": 88637,
+          "home_odds": 1.686,
+          "draw_odds": 4.16,
+          "away_odds": 5.49
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221592",
+          "event_league_id": null,
+          "home_odds": 1.64,
+          "draw_odds": 4.11,
+          "away_odds": 5.6
+        }
+      ]
+    },
+    {
+      "home_team": "Sunderland AFC",
+      "away_team": "Liverpool",
+      "league": "Premier League",
+      "start_time": 1799180100,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4007177",
+          "event_league_id": "27632",
+          "home_odds": 5.0,
+          "draw_odds": 4.1,
+          "away_odds": 1.64
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221594",
+          "event_league_id": null,
+          "home_odds": 4.9,
+          "draw_odds": 3.95,
+          "away_odds": 1.61
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783724728",
+          "event_league_id": 88637,
+          "home_odds": 4.88,
+          "draw_odds": 4.26,
+          "away_odds": 1.736
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221594",
+          "event_league_id": null,
+          "home_odds": 5.19,
+          "draw_odds": 4.21,
+          "away_odds": 1.67
+        }
+      ]
+    },
+    {
+      "home_team": "Crystal Palace",
+      "away_team": "Chelsea",
+      "league": "Premier League",
+      "start_time": 1799263800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4007178",
+          "event_league_id": "27632",
+          "home_odds": 4.2,
+          "draw_odds": 3.9,
+          "away_odds": 1.78
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221580",
+          "event_league_id": null,
+          "home_odds": 4.1,
+          "draw_odds": 3.8,
+          "away_odds": 1.75
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783724713",
+          "event_league_id": 88637,
+          "home_odds": 4.41,
+          "draw_odds": 4.04,
+          "away_odds": 1.847
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221580",
+          "event_league_id": null,
+          "home_odds": 4.31,
+          "draw_odds": 4.03,
+          "away_odds": 1.82
+        }
+      ]
+    },
+    {
+      "home_team": "Fulham",
+      "away_team": "Tottenham Hotspur",
+      "league": "Premier League",
+      "start_time": 1799263800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4007179",
+          "event_league_id": "27632",
+          "home_odds": 3.45,
+          "draw_odds": 3.55,
+          "away_odds": 2.05
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221584",
+          "event_league_id": null,
+          "home_odds": 3.4,
+          "draw_odds": 3.45,
+          "away_odds": 2.02
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783725166",
+          "event_league_id": 88637,
+          "home_odds": 3.555,
+          "draw_odds": 3.695,
+          "away_odds": 2.157
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221584",
+          "event_league_id": null,
+          "home_odds": 3.57,
+          "draw_odds": 3.66,
+          "away_odds": 2.1
+        }
+      ]
+    },
+    {
+      "home_team": "Ipswich Town",
+      "away_team": "Coventry City",
+      "league": "Championship",
+      "start_time": 1799263800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4007180",
+          "event_league_id": "27632",
+          "home_odds": 2.25,
+          "draw_odds": 3.5,
+          "away_odds": 3.05
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221586",
+          "event_league_id": null,
+          "home_odds": 2.21,
+          "draw_odds": 3.4,
+          "away_odds": 3
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783724716",
+          "event_league_id": 88637,
+          "home_odds": 2.303,
+          "draw_odds": 3.66,
+          "away_odds": 3.245
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221586",
+          "event_league_id": null,
+          "home_odds": 2.3,
+          "draw_odds": 3.6,
+          "away_odds": 3.14
+        }
+      ]
+    },
+    {
+      "home_team": "Leeds United",
+      "away_team": "Man. City",
+      "league": "Premier League",
+      "start_time": 1799266500,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4007181",
+          "event_league_id": "27632",
+          "home_odds": 3.0,
+          "draw_odds": 3.6,
+          "away_odds": 2.23
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221588",
+          "event_league_id": null,
+          "home_odds": 2.95,
+          "draw_odds": 3.5,
+          "away_odds": 2.19
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783724719",
+          "event_league_id": 88637,
+          "home_odds": 3.235,
+          "draw_odds": 3.735,
+          "away_odds": 2.28
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221588",
+          "event_league_id": null,
+          "home_odds": 3.11,
+          "draw_odds": 3.69,
+          "away_odds": 2.28
+        }
+      ]
+    },
+    {
+      "home_team": "Man. United",
+      "away_team": "Newcastle Utd.",
+      "league": "Premier League",
+      "start_time": 1799352000,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4007182",
+          "event_league_id": "27632",
+          "home_odds": 1.97,
+          "draw_odds": 3.85,
+          "away_odds": 3.4
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221590",
+          "event_league_id": null,
+          "home_odds": 1.94,
+          "draw_odds": 3.75,
+          "away_odds": 3.35
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783815888",
+          "event_league_id": 88637,
+          "home_odds": 2.116,
+          "draw_odds": 3.925,
+          "away_odds": 3.47
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221590",
+          "event_league_id": null,
+          "home_odds": 2.0,
+          "draw_odds": 3.95,
+          "away_odds": 3.49
+        }
+      ]
+    },
+    {
+      "home_team": "Coventry City",
+      "away_team": "Everton",
+      "league": "England. Premier League",
+      "start_time": 1800102600,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050535",
+          "event_league_id": "27632",
+          "home_odds": 3.25,
+          "draw_odds": 3.45,
+          "away_odds": 2.17
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221604",
+          "event_league_id": null,
+          "home_odds": 3.15,
+          "draw_odds": 3.35,
+          "away_odds": 2.14
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784269826",
+          "event_league_id": 88637,
+          "home_odds": 3.335,
+          "draw_odds": 3.635,
+          "away_odds": 2.27
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221604",
+          "event_league_id": null,
+          "home_odds": 3.31,
+          "draw_odds": 3.52,
+          "away_odds": 2.21
+        }
+      ]
+    },
+    {
+      "home_team": "Liverpool",
+      "away_team": "Crystal Palace",
+      "league": "Premier League",
+      "start_time": 1800111600,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050536",
+          "event_league_id": "27632",
+          "home_odds": 1.39,
+          "draw_odds": 5.2,
+          "away_odds": 7.2
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221608",
+          "event_league_id": null,
+          "home_odds": 1.36,
+          "draw_odds": 5,
+          "away_odds": 6.8
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784279025",
+          "event_league_id": 88637,
+          "home_odds": 1.46,
+          "draw_odds": 5.34,
+          "away_odds": 6.99
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221608",
+          "event_league_id": null,
+          "home_odds": 1.4,
+          "draw_odds": 5.31,
+          "away_odds": 7.41
+        }
+      ]
+    },
+    {
+      "home_team": "Newcastle Utd.",
+      "away_team": "Fulham",
+      "league": "Premier League",
+      "start_time": 1800111600,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050537",
+          "event_league_id": "27632",
+          "home_odds": 1.92,
+          "draw_odds": 3.55,
+          "away_odds": 3.85
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221612",
+          "event_league_id": null,
+          "home_odds": 1.89,
+          "draw_odds": 3.5,
+          "away_odds": 3.8
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784274252",
+          "event_league_id": 88637,
+          "home_odds": 2.007,
+          "draw_odds": 3.78,
+          "away_odds": 3.955
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221612",
+          "event_league_id": null,
+          "home_odds": 1.95,
+          "draw_odds": 3.64,
+          "away_odds": 3.96
+        }
+      ]
+    },
+    {
+      "home_team": "Aston Villa",
+      "away_team": "Man. United",
+      "league": "Premier League",
+      "start_time": 1800120600,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050538",
+          "event_league_id": "27632",
+          "home_odds": 1.93,
+          "draw_odds": 3.95,
+          "away_odds": 3.45
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221596",
+          "event_league_id": null,
+          "home_odds": 1.9,
+          "draw_odds": 3.85,
+          "away_odds": 3.4
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784279724",
+          "event_league_id": 88637,
+          "home_odds": 1.979,
+          "draw_odds": 4.15,
+          "away_odds": 3.71
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221596",
+          "event_league_id": null,
+          "home_odds": 1.96,
+          "draw_odds": 4.06,
+          "away_odds": 3.53
+        }
+      ]
+    },
+    {
+      "home_team": "Bournemouth",
+      "away_team": "Ipswich Town",
+      "league": "England. Premier League",
+      "start_time": 1800194400,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050541",
+          "event_league_id": "27632",
+          "home_odds": 1.42,
+          "draw_odds": 4.7,
+          "away_odds": 7.2
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221598",
+          "event_league_id": null,
+          "home_odds": 1.4,
+          "draw_odds": 4.6,
+          "away_odds": 7
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784279028",
+          "event_league_id": 88637,
+          "home_odds": 1.48,
+          "draw_odds": 4.93,
+          "away_odds": 7.29
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221598",
+          "event_league_id": null,
+          "home_odds": 1.43,
+          "draw_odds": 4.86,
+          "away_odds": 7.44
+        }
+      ]
+    },
+    {
+      "home_team": "Brentford",
+      "away_team": "Brighton",
+      "league": "Premier League",
+      "start_time": 1800302400,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050543",
+          "event_league_id": "27632",
+          "home_odds": 2.8,
+          "draw_odds": 3.55,
+          "away_odds": 2.4
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72221600",
+          "event_league_id": null,
+          "home_odds": 2.75,
+          "draw_odds": 3.45,
+          "away_odds": 2.36
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784276500",
+          "event_league_id": 88637,
+          "home_odds": 2.888,
+          "draw_odds": 3.675,
+          "away_odds": 2.518
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72221600",
+          "event_league_id": null,
+          "home_odds": 2.83,
+          "draw_odds": 3.62,
+          "away_odds": 2.44
         }
       ]
     },
@@ -943,17 +1143,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4047496",
           "event_league_id": "27630",
-          "home_odds": 1.39,
+          "home_odds": 1.4,
           "draw_odds": 4.6,
-          "away_odds": 6.6
+          "away_odds": 6.4
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72341592",
           "event_league_id": null,
-          "home_odds": 1.38,
+          "home_odds": 1.39,
           "draw_odds": 4.6,
-          "away_odds": 6.4
+          "away_odds": 6.2
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -967,9 +1167,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72341592",
           "event_league_id": null,
-          "home_odds": 1.41,
+          "home_odds": 1.42,
           "draw_odds": 4.9,
-          "away_odds": 6.9
+          "away_odds": 6.7
         }
       ]
     },
@@ -983,33 +1183,33 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4047497",
           "event_league_id": "27630",
-          "home_odds": 2.65,
+          "home_odds": 2.8,
           "draw_odds": 3.0,
-          "away_odds": 2.65
+          "away_odds": 2.51
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72341596",
           "event_league_id": null,
-          "home_odds": 2.6,
-          "draw_odds": 2.95,
-          "away_odds": 2.6
+          "home_odds": 2.75,
+          "draw_odds": 3,
+          "away_odds": 2.49
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "784096838",
           "event_league_id": 13709,
-          "home_odds": 2.72,
-          "draw_odds": 3.04,
-          "away_odds": 2.64
+          "home_odds": 2.917,
+          "draw_odds": 3.06,
+          "away_odds": 2.5
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72341596",
           "event_league_id": null,
-          "home_odds": 2.7,
+          "home_odds": 2.85,
           "draw_odds": 3.1,
-          "away_odds": 2.7
+          "away_odds": 2.6
         }
       ]
     },
@@ -1063,17 +1263,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4047500",
           "event_league_id": "27799",
-          "home_odds": 1.77,
+          "home_odds": 1.75,
           "draw_odds": 3.65,
-          "away_odds": 3.95
+          "away_odds": 4.1
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72342576",
           "event_league_id": null,
-          "home_odds": 1.76,
+          "home_odds": 1.73,
           "draw_odds": 3.6,
-          "away_odds": 3.9
+          "away_odds": 4
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -1087,9 +1287,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72342576",
           "event_league_id": null,
-          "home_odds": 1.8,
+          "home_odds": 1.77,
           "draw_odds": 3.75,
-          "away_odds": 4.1
+          "away_odds": 4.2
         }
       ]
     },
@@ -1103,33 +1303,33 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4047501",
           "event_league_id": "27799",
-          "home_odds": 2.55,
-          "draw_odds": 3.35,
-          "away_odds": 2.51
+          "home_odds": 2.6,
+          "draw_odds": 3.3,
+          "away_odds": 2.47
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72342578",
           "event_league_id": null,
-          "home_odds": 2.55,
-          "draw_odds": 3.3,
-          "away_odds": 2.49
+          "home_odds": 2.6,
+          "draw_odds": 3.25,
+          "away_odds": 2.45
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "784097253",
           "event_league_id": 24637,
-          "home_odds": 2.63,
-          "draw_odds": 3.28,
-          "away_odds": 2.49
+          "home_odds": 2.66,
+          "draw_odds": 3.34,
+          "away_odds": 2.44
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72342578",
           "event_league_id": null,
-          "home_odds": 2.6,
-          "draw_odds": 3.4,
-          "away_odds": 2.55
+          "home_odds": 2.65,
+          "draw_odds": 3.33,
+          "away_odds": 2.5
         }
       ]
     },
@@ -1143,33 +1343,33 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4047502",
           "event_league_id": "27799",
-          "home_odds": 1.66,
-          "draw_odds": 3.7,
-          "away_odds": 4.7
+          "home_odds": 1.68,
+          "draw_odds": 3.6,
+          "away_odds": 4.5
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72342586",
           "event_league_id": null,
-          "home_odds": 1.65,
-          "draw_odds": 3.65,
-          "away_odds": 4.6
+          "home_odds": 1.67,
+          "draw_odds": 3.6,
+          "away_odds": 4.5
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "784097259",
           "event_league_id": 24637,
-          "home_odds": 1.66,
-          "draw_odds": 3.72,
-          "away_odds": 4.79
+          "home_odds": 1.74,
+          "draw_odds": 3.62,
+          "away_odds": 4.395
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72342586",
           "event_league_id": null,
-          "home_odds": 1.68,
-          "draw_odds": 3.75,
-          "away_odds": 4.8
+          "home_odds": 1.71,
+          "draw_odds": 3.7,
+          "away_odds": 4.7
         }
       ]
     },
@@ -1183,17 +1383,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3976000",
           "event_league_id": "27817",
-          "home_odds": 2.51,
+          "home_odds": 2.48,
           "draw_odds": 3.45,
-          "away_odds": 2.7
+          "away_odds": 2.75
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72478814",
           "event_league_id": null,
-          "home_odds": 2.5,
-          "draw_odds": 3.4,
-          "away_odds": 2.65
+          "home_odds": 2.49,
+          "draw_odds": 3.45,
+          "away_odds": 2.75
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -1207,9 +1407,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72478814",
           "event_league_id": null,
-          "home_odds": 2.6,
+          "home_odds": 2.57,
           "draw_odds": 3.6,
-          "away_odds": 2.79
+          "away_odds": 2.83
         }
       ]
     },
@@ -1231,9 +1431,9 @@
           "bookmaker": "Betway Ghana",
           "event_id": "72478820",
           "event_league_id": null,
-          "home_odds": 1.1,
-          "draw_odds": 9.6,
-          "away_odds": 23
+          "home_odds": 1.09,
+          "draw_odds": 10,
+          "away_odds": 25
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -1247,49 +1447,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72478820",
           "event_league_id": null,
-          "home_odds": 1.11,
-          "draw_odds": 11.69,
-          "away_odds": 27.07
-        }
-      ]
-    },
-    {
-      "home_team": "Real Sociedad San Sebastian",
-      "away_team": "CA Osasuna",
-      "league": "La Liga",
-      "start_time": 1798911000,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3976004",
-          "event_league_id": "27817",
-          "home_odds": 1.74,
-          "draw_odds": 3.85,
-          "away_odds": 4.4
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72478822",
-          "event_league_id": null,
-          "home_odds": 1.62,
-          "draw_odds": 4.2,
-          "away_odds": 4.8
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780427287",
-          "event_league_id": 127733,
-          "home_odds": 1.694,
-          "draw_odds": 4.31,
-          "away_odds": 5.18
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72478822",
-          "event_league_id": null,
-          "home_odds": 1.72,
-          "draw_odds": 4.24,
-          "away_odds": 4.89
+          "home_odds": 1.1,
+          "draw_odds": 12.3,
+          "away_odds": 29.85
         }
       ]
     },
@@ -1311,9 +1471,9 @@
           "bookmaker": "Betway Ghana",
           "event_id": "72478824",
           "event_league_id": null,
-          "home_odds": 1.91,
+          "home_odds": 1.9,
           "draw_odds": 3.85,
-          "away_odds": 3.6
+          "away_odds": 3.65
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -1327,9 +1487,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72478824",
           "event_league_id": null,
-          "home_odds": 1.97,
-          "draw_odds": 4.04,
-          "away_odds": 3.77
+          "home_odds": 1.99,
+          "draw_odds": 4.01,
+          "away_odds": 3.75
         }
       ]
     },
@@ -1343,33 +1503,33 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3996061",
           "event_league_id": "27817",
-          "home_odds": 9.2,
-          "draw_odds": 6.6,
-          "away_odds": 1.26
+          "home_odds": 9.8,
+          "draw_odds": 7.4,
+          "away_odds": 1.23
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72478838",
           "event_league_id": null,
-          "home_odds": 8.8,
-          "draw_odds": 6.4,
-          "away_odds": 1.24
+          "home_odds": 9.2,
+          "draw_odds": 6.6,
+          "away_odds": 1.22
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "781545165",
           "event_league_id": 127733,
-          "home_odds": 11.5,
-          "draw_odds": 6.92,
-          "away_odds": 1.275
+          "home_odds": 12.4,
+          "draw_odds": 7.31,
+          "away_odds": 1.253
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72478838",
           "event_league_id": null,
-          "home_odds": 9.58,
-          "draw_odds": 6.98,
-          "away_odds": 1.26
+          "home_odds": 10.23,
+          "draw_odds": 7.23,
+          "away_odds": 1.24
         }
       ]
     },
@@ -1383,15 +1543,15 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3996062",
           "event_league_id": "27817",
-          "home_odds": 2.34,
-          "draw_odds": 3.55,
+          "home_odds": 2.36,
+          "draw_odds": 3.5,
           "away_odds": 2.85
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72478826",
           "event_league_id": null,
-          "home_odds": 2.3,
+          "home_odds": 2.32,
           "draw_odds": 3.45,
           "away_odds": 2.8
         },
@@ -1407,9 +1567,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72478826",
           "event_league_id": null,
-          "home_odds": 2.38,
-          "draw_odds": 3.61,
-          "away_odds": 2.92
+          "home_odds": 2.4,
+          "draw_odds": 3.58,
+          "away_odds": 2.91
         }
       ]
     },
@@ -1504,14 +1664,14 @@
           "event_id": "3996068",
           "event_league_id": "27817",
           "home_odds": 1.08,
-          "draw_odds": 12.0,
-          "away_odds": 23.0
+          "draw_odds": 13.0,
+          "away_odds": 24.0
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72478840",
           "event_league_id": null,
-          "home_odds": 1.07,
+          "home_odds": 1.06,
           "draw_odds": 11,
           "away_odds": 21
         },
@@ -1528,8 +1688,8 @@
           "event_id": "sr:match:72478840",
           "event_league_id": null,
           "home_odds": 1.08,
-          "draw_odds": 12.95,
-          "away_odds": 25.52
+          "draw_odds": 13.2,
+          "away_odds": 26.38
         }
       ]
     },
@@ -1574,46 +1734,6 @@
       ]
     },
     {
-      "home_team": "AC Monza",
-      "away_team": "AC Milan",
-      "league": "Italy. Serie A",
-      "start_time": 1798919100,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3973140",
-          "event_league_id": "27802",
-          "home_odds": 3.85,
-          "draw_odds": 3.3,
-          "away_odds": 2.0
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "71945518",
-          "event_league_id": null,
-          "home_odds": 4.1,
-          "draw_odds": 3.75,
-          "away_odds": 1.81
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "779277473",
-          "event_league_id": 110163,
-          "home_odds": 4.16,
-          "draw_odds": 3.735,
-          "away_odds": 1.97
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:71945518",
-          "event_league_id": null,
-          "home_odds": 4.11,
-          "draw_odds": 3.75,
-          "away_odds": 1.96
-        }
-      ]
-    },
-    {
       "home_team": "Como 1907",
       "away_team": "US Lecce",
       "league": "Serie A",
@@ -1623,17 +1743,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3975965",
           "event_league_id": "27802",
-          "home_odds": 1.29,
-          "draw_odds": 5.6,
-          "away_odds": 9.2
+          "home_odds": 1.28,
+          "draw_odds": 5.8,
+          "away_odds": 9.4
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "71945512",
           "event_league_id": null,
-          "home_odds": 1.25,
+          "home_odds": 1.24,
           "draw_odds": 6.2,
-          "away_odds": 10
+          "away_odds": 11
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -1647,9 +1767,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:71945512",
           "event_league_id": null,
-          "home_odds": 1.28,
-          "draw_odds": 6.76,
-          "away_odds": 11.03
+          "home_odds": 1.27,
+          "draw_odds": 6.88,
+          "away_odds": 11.51
         }
       ]
     },
@@ -1711,17 +1831,17 @@
           "bookmaker": "Betway Ghana",
           "event_id": "71945520",
           "event_league_id": null,
-          "home_odds": 6.8,
-          "draw_odds": 4.7,
-          "away_odds": 1.4
+          "home_odds": 7,
+          "draw_odds": 4.8,
+          "away_odds": 1.41
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "779269458",
           "event_league_id": 110163,
-          "home_odds": 8.1,
-          "draw_odds": 5.04,
-          "away_odds": 1.441
+          "home_odds": 7.6,
+          "draw_odds": 4.885,
+          "away_odds": 1.472
         },
         {
           "bookmaker": "SportyBet Ghana",
@@ -1743,33 +1863,33 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3980947",
           "event_league_id": "27802",
-          "home_odds": 1.75,
-          "draw_odds": 3.85,
+          "home_odds": 1.73,
+          "draw_odds": 3.95,
           "away_odds": 4.4
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "71945540",
           "event_league_id": null,
-          "home_odds": 1.73,
-          "draw_odds": 3.75,
+          "home_odds": 1.71,
+          "draw_odds": 3.85,
           "away_odds": 4.3
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "781182841",
           "event_league_id": 110163,
-          "home_odds": 1.835,
-          "draw_odds": 4.06,
-          "away_odds": 4.465
+          "home_odds": 1.793,
+          "draw_odds": 4.17,
+          "away_odds": 4.585
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:71945540",
           "event_league_id": null,
-          "home_odds": 1.79,
-          "draw_odds": 3.99,
-          "away_odds": 4.54
+          "home_odds": 1.77,
+          "draw_odds": 4.09,
+          "away_odds": 4.55
         }
       ]
     },
@@ -1783,33 +1903,33 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3983964",
           "event_league_id": "27802",
-          "home_odds": 2.34,
+          "home_odds": 2.31,
           "draw_odds": 3.7,
-          "away_odds": 2.75
+          "away_odds": 2.8
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "71945530",
           "event_league_id": null,
-          "home_odds": 2.3,
-          "draw_odds": 3.6,
-          "away_odds": 2.7
+          "home_odds": 2.27,
+          "draw_odds": 3.65,
+          "away_odds": 2.75
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "781184525",
           "event_league_id": 110163,
-          "home_odds": 2.505,
-          "draw_odds": 3.955,
-          "away_odds": 2.752
+          "home_odds": 2.39,
+          "draw_odds": 3.975,
+          "away_odds": 2.895
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:71945530",
           "event_league_id": null,
-          "home_odds": 2.4,
-          "draw_odds": 3.82,
-          "away_odds": 2.84
+          "home_odds": 2.37,
+          "draw_odds": 3.85,
+          "away_odds": 2.88
         }
       ]
     },
@@ -1887,9 +2007,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:71945528",
           "event_league_id": null,
-          "home_odds": 3.12,
-          "draw_odds": 3.89,
-          "away_odds": 2.16
+          "home_odds": 3.15,
+          "draw_odds": 3.93,
+          "away_odds": 2.18
         }
       ]
     },
@@ -1970,6 +2090,86 @@
           "home_odds": 1.42,
           "draw_odds": 4.93,
           "away_odds": 7.46
+        }
+      ]
+    },
+    {
+      "home_team": "Ascoli Calcio 1898",
+      "away_team": "Catanzaro",
+      "league": "Serie B",
+      "start_time": 1799589600,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4009545",
+          "event_league_id": "27737",
+          "home_odds": 1.88,
+          "draw_odds": 3.45,
+          "away_odds": 4.0
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "73093282",
+          "event_league_id": null,
+          "home_odds": 1.84,
+          "draw_odds": 3.35,
+          "away_odds": 3.9
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783108351",
+          "event_league_id": 7067,
+          "home_odds": 1.87,
+          "draw_odds": 3.4,
+          "away_odds": 4.14
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:73093282",
+          "event_league_id": null,
+          "home_odds": 1.87,
+          "draw_odds": 3.4,
+          "away_odds": 4.0
+        }
+      ]
+    },
+    {
+      "home_team": "SC Pisa",
+      "away_team": "US Avellino",
+      "league": "Serie B",
+      "start_time": 1799597700,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4009546",
+          "event_league_id": "27737",
+          "home_odds": 1.89,
+          "draw_odds": 3.6,
+          "away_odds": 3.85
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "73093296",
+          "event_league_id": null,
+          "home_odds": 1.85,
+          "draw_odds": 3.45,
+          "away_odds": 3.7
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "783108345",
+          "event_league_id": 7067,
+          "home_odds": 1.87,
+          "draw_odds": 3.68,
+          "away_odds": 3.79
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:73093296",
+          "event_league_id": null,
+          "home_odds": 1.88,
+          "draw_odds": 3.5,
+          "away_odds": 3.8
         }
       ]
     },
@@ -2090,86 +2290,6 @@
           "home_odds": 3.6,
           "draw_odds": 3.2,
           "away_odds": 2.1
-        }
-      ]
-    },
-    {
-      "home_team": "Ascoli Calcio 1898",
-      "away_team": "Catanzaro",
-      "league": "Serie B",
-      "start_time": 1799589600,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4009545",
-          "event_league_id": "27737",
-          "home_odds": 1.88,
-          "draw_odds": 3.45,
-          "away_odds": 4.0
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "73093282",
-          "event_league_id": null,
-          "home_odds": 1.84,
-          "draw_odds": 3.35,
-          "away_odds": 3.9
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783108351",
-          "event_league_id": 7067,
-          "home_odds": 1.87,
-          "draw_odds": 3.4,
-          "away_odds": 4.14
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:73093282",
-          "event_league_id": null,
-          "home_odds": 1.87,
-          "draw_odds": 3.4,
-          "away_odds": 4.0
-        }
-      ]
-    },
-    {
-      "home_team": "SC Pisa",
-      "away_team": "US Avellino",
-      "league": "Serie B",
-      "start_time": 1799597700,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4009546",
-          "event_league_id": "27737",
-          "home_odds": 1.89,
-          "draw_odds": 3.6,
-          "away_odds": 3.85
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "73093296",
-          "event_league_id": null,
-          "home_odds": 1.85,
-          "draw_odds": 3.45,
-          "away_odds": 3.7
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "783108345",
-          "event_league_id": 7067,
-          "home_odds": 1.87,
-          "draw_odds": 3.68,
-          "away_odds": 3.79
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:73093296",
-          "event_league_id": null,
-          "home_odds": 1.88,
-          "draw_odds": 3.5,
-          "away_odds": 3.8
         }
       ]
     },
@@ -2368,8 +2488,8 @@
           "event_id": "sr:match:72513422",
           "event_league_id": null,
           "home_odds": 1.46,
-          "draw_odds": 4.78,
-          "away_odds": 6.79
+          "draw_odds": 4.76,
+          "away_odds": 6.89
         }
       ]
     },
@@ -2543,17 +2663,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4012330",
           "event_league_id": "27782",
-          "home_odds": 2.15,
+          "home_odds": 2.1,
           "draw_odds": 3.8,
-          "away_odds": 3.0
+          "away_odds": 3.1
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72036396",
           "event_league_id": null,
-          "home_odds": 2.12,
+          "home_odds": 2.06,
           "draw_odds": 3.7,
-          "away_odds": 2.95
+          "away_odds": 3.05
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -2567,9 +2687,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72036396",
           "event_league_id": null,
-          "home_odds": 2.19,
-          "draw_odds": 3.86,
-          "away_odds": 3.08
+          "home_odds": 2.13,
+          "draw_odds": 3.89,
+          "away_odds": 3.19
         }
       ]
     },
@@ -2625,14 +2745,14 @@
           "event_league_id": "27782",
           "home_odds": 1.66,
           "draw_odds": 4.1,
-          "away_odds": 4.8
+          "away_odds": 4.7
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72036390",
           "event_league_id": null,
-          "home_odds": 1.63,
-          "draw_odds": 3.95,
+          "home_odds": 1.64,
+          "draw_odds": 4,
           "away_odds": 4.6
         },
         {
@@ -2648,48 +2768,8 @@
           "event_id": "sr:match:72036390",
           "event_league_id": null,
           "home_odds": 1.68,
-          "draw_odds": 4.18,
-          "away_odds": 4.9
-        }
-      ]
-    },
-    {
-      "home_team": "FC Lorient",
-      "away_team": "AJ Auxerre",
-      "league": "Ligue 1",
-      "start_time": 1798920000,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3982562",
-          "event_league_id": "27782",
-          "home_odds": 1.7,
-          "draw_odds": 3.6,
-          "away_odds": 5.2
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72036372",
-          "event_league_id": null,
-          "home_odds": 1.6,
-          "draw_odds": 3.9,
-          "away_odds": 5.6
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780427284",
-          "event_league_id": 12821,
-          "home_odds": 1.685,
-          "draw_odds": 3.985,
-          "away_odds": 5.85
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72036372",
-          "event_league_id": null,
-          "home_odds": 1.68,
-          "draw_odds": 3.99,
-          "away_odds": 5.79
+          "draw_odds": 4.19,
+          "away_odds": 4.83
         }
       ]
     },
@@ -2743,16 +2823,16 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3982569",
           "event_league_id": "27782",
-          "home_odds": 4.8,
-          "draw_odds": 4.4,
-          "away_odds": 1.61
+          "home_odds": 4.7,
+          "draw_odds": 4.3,
+          "away_odds": 1.62
         },
         {
           "bookmaker": "Betway Ghana",
           "event_id": "72036368",
           "event_league_id": null,
-          "home_odds": 5,
-          "draw_odds": 4.5,
+          "home_odds": 5.2,
+          "draw_odds": 4.6,
           "away_odds": 1.54
         },
         {
@@ -2767,9 +2847,49 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72036368",
           "event_league_id": null,
-          "home_odds": 5.33,
-          "draw_odds": 4.85,
+          "home_odds": 5.28,
+          "draw_odds": 4.82,
           "away_odds": 1.6
+        }
+      ]
+    },
+    {
+      "home_team": "FC Annecy",
+      "away_team": "AS Saint-Etienne",
+      "league": "Ligue 2",
+      "start_time": 1799091900,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "3987229",
+          "event_league_id": "27803",
+          "home_odds": 4.7,
+          "draw_odds": 3.8,
+          "away_odds": 1.68
+        },
+        {
+          "bookmaker": "Betway Ghana",
+          "event_id": "72037506",
+          "event_league_id": null,
+          "home_odds": 4.6,
+          "draw_odds": 3.75,
+          "away_odds": 1.65
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781457610",
+          "event_league_id": 12829,
+          "home_odds": 4.6,
+          "draw_odds": 4.05,
+          "away_odds": 1.65
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72037506",
+          "event_league_id": null,
+          "home_odds": 4.8,
+          "draw_odds": 3.9,
+          "away_odds": 1.69
         }
       ]
     },
@@ -2792,8 +2912,8 @@
           "event_id": "77953784",
           "event_league_id": null,
           "home_odds": 1.71,
-          "draw_odds": 3.6,
-          "away_odds": 4.2
+          "draw_odds": 3.65,
+          "away_odds": 4.3
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -2810,206 +2930,6 @@
           "home_odds": 1.75,
           "draw_odds": 3.8,
           "away_odds": 4.5
-        }
-      ]
-    },
-    {
-      "home_team": "Clermont Foot 63",
-      "away_team": "Pau FC",
-      "league": "Ligue 2",
-      "start_time": 1798912800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3987222",
-          "event_league_id": "27803",
-          "home_odds": 2.75,
-          "draw_odds": 3.25,
-          "away_odds": 2.5
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72037508",
-          "event_league_id": null,
-          "home_odds": 2.75,
-          "draw_odds": 3.25,
-          "away_odds": 2.45
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781458193",
-          "event_league_id": 12829,
-          "home_odds": 2.76,
-          "draw_odds": 3.24,
-          "away_odds": 2.48
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72037508",
-          "event_league_id": null,
-          "home_odds": 2.8,
-          "draw_odds": 3.25,
-          "away_odds": 2.5
-        }
-      ]
-    },
-    {
-      "home_team": "USL Dunkerque",
-      "away_team": "US Boulogne",
-      "league": "Ligue 2",
-      "start_time": 1798912800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3987224",
-          "event_league_id": "27803",
-          "home_odds": 2.75,
-          "draw_odds": 3.2,
-          "away_odds": 2.54
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72037512",
-          "event_league_id": null,
-          "home_odds": 2.6,
-          "draw_odds": 3.2,
-          "away_odds": 2.6
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781457613",
-          "event_league_id": 12829,
-          "home_odds": 2.65,
-          "draw_odds": 3.3,
-          "away_odds": 2.53
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72037512",
-          "event_league_id": null,
-          "home_odds": 2.8,
-          "draw_odds": 3.2,
-          "away_odds": 2.55
-        }
-      ]
-    },
-    {
-      "home_team": "Grenoble Foot",
-      "away_team": "Sochaux-Montbeliard",
-      "league": "Ligue 2",
-      "start_time": 1798912800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3987225",
-          "event_league_id": "27803",
-          "home_odds": 2.6,
-          "draw_odds": 3.05,
-          "away_odds": 2.75
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72037514",
-          "event_league_id": null,
-          "home_odds": 2.55,
-          "draw_odds": 3.05,
-          "away_odds": 2.75
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781458205",
-          "event_league_id": 12829,
-          "home_odds": 2.55,
-          "draw_odds": 3.02,
-          "away_odds": 2.84
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72037514",
-          "event_league_id": null,
-          "home_odds": 2.65,
-          "draw_odds": 3.1,
-          "away_odds": 2.8
-        }
-      ]
-    },
-    {
-      "home_team": "Montpellier HSC",
-      "away_team": "EA Guingamp",
-      "league": "Ligue 2",
-      "start_time": 1798912800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3987226",
-          "event_league_id": "27803",
-          "home_odds": 1.93,
-          "draw_odds": 3.45,
-          "away_odds": 3.8
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72037518",
-          "event_league_id": null,
-          "home_odds": 1.75,
-          "draw_odds": 3.75,
-          "away_odds": 4.2
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781458202",
-          "event_league_id": 12829,
-          "home_odds": 1.929,
-          "draw_odds": 3.64,
-          "away_odds": 3.615
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72037518",
-          "event_league_id": null,
-          "home_odds": 1.95,
-          "draw_odds": 3.5,
-          "away_odds": 3.8
-        }
-      ]
-    },
-    {
-      "home_team": "FC Annecy",
-      "away_team": "AS Saint-Etienne",
-      "league": "Ligue 2",
-      "start_time": 1799091900,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3987229",
-          "event_league_id": "27803",
-          "home_odds": 4.7,
-          "draw_odds": 3.8,
-          "away_odds": 1.68
-        },
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72037506",
-          "event_league_id": null,
-          "home_odds": 4.5,
-          "draw_odds": 3.65,
-          "away_odds": 1.65
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781457610",
-          "event_league_id": 12829,
-          "home_odds": 4.6,
-          "draw_odds": 4.05,
-          "away_odds": 1.65
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72037506",
-          "event_league_id": null,
-          "home_odds": 4.8,
-          "draw_odds": 3.9,
-          "away_odds": 1.69
         }
       ]
     },
@@ -3591,9 +3511,9 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4008273",
           "event_league_id": "28609",
-          "home_odds": 4.1,
-          "draw_odds": 3.9,
-          "away_odds": 1.75
+          "home_odds": 4.3,
+          "draw_odds": 3.8,
+          "away_odds": 1.73
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -3607,9 +3527,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76511452",
           "event_league_id": null,
-          "home_odds": 4.2,
+          "home_odds": 4.4,
           "draw_odds": 3.9,
-          "away_odds": 1.76
+          "away_odds": 1.75
         }
       ]
     },
@@ -3623,25 +3543,25 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4008274",
           "event_league_id": "28609",
-          "home_odds": 4.1,
-          "draw_odds": 3.6,
-          "away_odds": 1.82
+          "home_odds": 4.3,
+          "draw_odds": 3.65,
+          "away_odds": 1.78
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "780295686",
           "event_league_id": 108319,
-          "home_odds": 3.99,
-          "draw_odds": 3.62,
-          "away_odds": 1.84
+          "home_odds": 4.225,
+          "draw_odds": 3.72,
+          "away_odds": 1.77
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76511498",
           "event_league_id": null,
-          "home_odds": 4.2,
-          "draw_odds": 3.6,
-          "away_odds": 1.83
+          "home_odds": 4.3,
+          "draw_odds": 3.7,
+          "away_odds": 1.8
         }
       ]
     },
@@ -3767,9 +3687,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76511456",
           "event_league_id": null,
-          "home_odds": 1.74,
+          "home_odds": 1.75,
           "draw_odds": 3.75,
-          "away_odds": 4.4
+          "away_odds": 4.5
         }
       ]
     },
@@ -3799,9 +3719,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76511454",
           "event_league_id": null,
-          "home_odds": 3.2,
+          "home_odds": 3.25,
           "draw_odds": 3.5,
-          "away_odds": 2.1
+          "away_odds": 2.15
         }
       ]
     },
@@ -3831,9 +3751,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76511458",
           "event_league_id": null,
-          "home_odds": 1.53,
-          "draw_odds": 4.1,
-          "away_odds": 5.7
+          "home_odds": 1.54,
+          "draw_odds": 4.2,
+          "away_odds": 5.8
         }
       ]
     },
@@ -3847,9 +3767,9 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4008281",
           "event_league_id": "28609",
-          "home_odds": 1.19,
-          "draw_odds": 6.8,
-          "away_odds": 12.0
+          "home_odds": 1.18,
+          "draw_odds": 7.0,
+          "away_odds": 13.0
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -3863,9 +3783,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76511468",
           "event_league_id": null,
-          "home_odds": 1.19,
-          "draw_odds": 6.8,
-          "away_odds": 12.5
+          "home_odds": 1.18,
+          "draw_odds": 7.2,
+          "away_odds": 13.5
         }
       ]
     },
@@ -3895,9 +3815,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76511492",
           "event_league_id": null,
-          "home_odds": 19.5,
-          "draw_odds": 9.8,
-          "away_odds": 1.09
+          "home_odds": 20.0,
+          "draw_odds": 10.0,
+          "away_odds": 1.1
         }
       ]
     },
@@ -4071,25 +3991,25 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4008288",
           "event_league_id": "28609",
-          "home_odds": 1.63,
-          "draw_odds": 4.1,
-          "away_odds": 4.7
+          "home_odds": 1.58,
+          "draw_odds": 4.2,
+          "away_odds": 5.0
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "780255941",
           "event_league_id": 108319,
-          "home_odds": 1.6,
-          "draw_odds": 4.25,
-          "away_odds": 4.785
+          "home_odds": 1.553,
+          "draw_odds": 4.35,
+          "away_odds": 5.11
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76511482",
           "event_league_id": null,
-          "home_odds": 1.63,
-          "draw_odds": 4.1,
-          "away_odds": 4.75
+          "home_odds": 1.58,
+          "draw_odds": 4.2,
+          "away_odds": 5.0
         }
       ]
     },
@@ -4199,9 +4119,9 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4047498",
           "event_league_id": "27630",
-          "home_odds": 2.6,
+          "home_odds": 2.75,
           "draw_odds": 3.45,
-          "away_odds": 2.43
+          "away_odds": 2.28
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -4215,9 +4135,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72341578",
           "event_league_id": null,
-          "home_odds": 2.65,
-          "draw_odds": 3.5,
-          "away_odds": 2.5
+          "home_odds": 2.85,
+          "draw_odds": 3.6,
+          "away_odds": 2.35
         }
       ]
     },
@@ -4254,6 +4174,38 @@
       ]
     },
     {
+      "home_team": "Athletic Bilbao",
+      "away_team": "RC Deportivo La Coruna",
+      "league": "Spain Copa del Rey",
+      "start_time": 1799257500,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4035976",
+          "event_league_id": "27805",
+          "home_odds": 1.49,
+          "draw_odds": 4.1,
+          "away_odds": 6.4
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784259203",
+          "event_league_id": 119243,
+          "home_odds": 1.55,
+          "draw_odds": 4.25,
+          "away_odds": 6.15
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77140724",
+          "event_league_id": null,
+          "home_odds": 1.5,
+          "draw_odds": 4.2,
+          "away_odds": 6.5
+        }
+      ]
+    },
+    {
       "home_team": "Sporting Gijon",
       "away_team": "FC Barcelona",
       "league": "Spain Copa del Rey",
@@ -4263,8 +4215,8 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4013672",
           "event_league_id": "27805",
-          "home_odds": 21.0,
-          "draw_odds": 9.2,
+          "home_odds": 22.0,
+          "draw_odds": 9.4,
           "away_odds": 1.09
         },
         {
@@ -4279,9 +4231,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:77140716",
           "event_league_id": null,
-          "home_odds": 22.0,
-          "draw_odds": 9.6,
-          "away_odds": 1.1
+          "home_odds": 23.0,
+          "draw_odds": 9.8,
+          "away_odds": 1.09
         }
       ]
     },
@@ -4295,25 +4247,25 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4017508",
           "event_league_id": "27805",
-          "home_odds": 5.6,
-          "draw_odds": 4.4,
-          "away_odds": 1.51
+          "home_odds": 5.4,
+          "draw_odds": 4.3,
+          "away_odds": 1.53
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "784269342",
           "event_league_id": 119243,
-          "home_odds": 6.1,
-          "draw_odds": 4.45,
-          "away_odds": 1.53
+          "home_odds": 5.65,
+          "draw_odds": 4.55,
+          "away_odds": 1.55
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:77140714",
           "event_league_id": null,
-          "home_odds": 5.7,
-          "draw_odds": 4.4,
-          "away_odds": 1.52
+          "home_odds": 5.5,
+          "draw_odds": 4.3,
+          "away_odds": 1.54
         }
       ]
     },
@@ -4327,25 +4279,25 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4022387",
           "event_league_id": "27805",
-          "home_odds": 12.0,
-          "draw_odds": 7.4,
-          "away_odds": 1.18
+          "home_odds": 21.0,
+          "draw_odds": 8.2,
+          "away_odds": 1.11
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "784258674",
           "event_league_id": 119243,
-          "home_odds": 13.0,
-          "draw_odds": 7.3,
-          "away_odds": 1.208
+          "home_odds": 17.0,
+          "draw_odds": 6.9,
+          "away_odds": 1.196
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:77140710",
           "event_league_id": null,
-          "home_odds": 12.0,
-          "draw_odds": 7.5,
-          "away_odds": 1.19
+          "home_odds": 22.0,
+          "draw_odds": 8.8,
+          "away_odds": 1.12
         }
       ]
     },
@@ -4423,9 +4375,9 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4023040",
           "event_league_id": "27805",
-          "home_odds": 2.27,
+          "home_odds": 2.14,
           "draw_odds": 3.25,
-          "away_odds": 3.15
+          "away_odds": 3.35
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -4439,41 +4391,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:77140722",
           "event_league_id": null,
-          "home_odds": 2.3,
-          "draw_odds": 3.25,
-          "away_odds": 3.2
-        }
-      ]
-    },
-    {
-      "home_team": "Athletic Bilbao",
-      "away_team": "RC Deportivo La Coruna",
-      "league": "Spain Copa del Rey",
-      "start_time": 1799257500,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4035976",
-          "event_league_id": "27805",
-          "home_odds": 1.48,
-          "draw_odds": 4.1,
-          "away_odds": 6.6
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784259203",
-          "event_league_id": 119243,
-          "home_odds": 1.55,
-          "draw_odds": 4.25,
-          "away_odds": 6.15
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77140724",
-          "event_league_id": null,
-          "home_odds": 1.49,
-          "draw_odds": 4.2,
-          "away_odds": 6.8
+          "home_odds": 2.15,
+          "draw_odds": 3.3,
+          "away_odds": 3.4
         }
       ]
     },
@@ -4591,9 +4511,9 @@
           "bookmaker": "Betway Ghana",
           "event_id": "77951628",
           "event_league_id": null,
-          "home_odds": 3,
+          "home_odds": 3.05,
           "draw_odds": 3.25,
-          "away_odds": 2.18
+          "away_odds": 2.19
         },
         {
           "bookmaker": "SportyBet Ghana",
@@ -4967,25 +4887,25 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4021231",
           "event_league_id": "27783",
-          "home_odds": 3.4,
+          "home_odds": 3.5,
           "draw_odds": 3.9,
-          "away_odds": 1.86
+          "away_odds": 1.82
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "781547719",
           "event_league_id": 2018747,
-          "home_odds": 3.365,
-          "draw_odds": 3.86,
-          "away_odds": 1.91
+          "home_odds": 3.845,
+          "draw_odds": 3.98,
+          "away_odds": 1.76
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:72044938",
           "event_league_id": null,
-          "home_odds": 3.5,
+          "home_odds": 3.6,
           "draw_odds": 4.0,
-          "away_odds": 1.88
+          "away_odds": 1.84
         }
       ]
     },
@@ -5086,6 +5006,134 @@
       ]
     },
     {
+      "home_team": "Ayr United FC",
+      "away_team": "Arbroath FC",
+      "league": "Scotland Championship",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050515",
+          "event_league_id": "27786",
+          "home_odds": 1.77,
+          "draw_odds": 3.45,
+          "away_odds": 4.3
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784303887",
+          "event_league_id": 281713,
+          "home_odds": 1.71,
+          "draw_odds": 3.42,
+          "away_odds": 4.4
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72202800",
+          "event_league_id": null,
+          "home_odds": 1.79,
+          "draw_odds": 3.5,
+          "away_odds": 4.4
+        }
+      ]
+    },
+    {
+      "home_team": "Stenhousemuir FC",
+      "away_team": "Greenock Morton FC",
+      "league": "Scotland Championship",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050516",
+          "event_league_id": "27786",
+          "home_odds": 2.11,
+          "draw_odds": 3.25,
+          "away_odds": 3.25
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784303890",
+          "event_league_id": 281713,
+          "home_odds": 2.0,
+          "draw_odds": 3.24,
+          "away_odds": 3.36
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72202808",
+          "event_league_id": null,
+          "home_odds": 2.15,
+          "draw_odds": 3.33,
+          "away_odds": 3.3
+        }
+      ]
+    },
+    {
+      "home_team": "Partick Thistle FC",
+      "away_team": "Livingston FC",
+      "league": "Scotland Championship",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050517",
+          "event_league_id": "27786",
+          "home_odds": 1.98,
+          "draw_odds": 3.4,
+          "away_odds": 3.45
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784287344",
+          "event_league_id": 281713,
+          "home_odds": 1.94,
+          "draw_odds": 3.34,
+          "away_odds": 3.43
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72202806",
+          "event_league_id": null,
+          "home_odds": 2.0,
+          "draw_odds": 3.5,
+          "away_odds": 3.5
+        }
+      ]
+    },
+    {
+      "home_team": "Dunfermline Athletic FC",
+      "away_team": "Queens Park FC",
+      "league": "Scotland Championship",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050519",
+          "event_league_id": "27786",
+          "home_odds": 1.18,
+          "draw_odds": 6.2,
+          "away_odds": 12.0
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784287347",
+          "event_league_id": 281713,
+          "home_odds": 1.136,
+          "draw_odds": 6.3,
+          "away_odds": 12.5
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72202802",
+          "event_league_id": null,
+          "home_odds": 1.19,
+          "draw_odds": 6.6,
+          "away_odds": 13.0
+        }
+      ]
+    },
+    {
       "home_team": "Greenock Morton FC",
       "away_team": "Ayr United FC",
       "league": "Scotland Championship",
@@ -5095,25 +5143,25 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3988798",
           "event_league_id": "27786",
-          "home_odds": 3.2,
-          "draw_odds": 3.2,
-          "away_odds": 2.14
+          "home_odds": 3.65,
+          "draw_odds": 3.35,
+          "away_odds": 1.93
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "775838316",
           "event_league_id": 281713,
-          "home_odds": 3.205,
-          "draw_odds": 3.125,
-          "away_odds": 2.11
+          "home_odds": 3.67,
+          "draw_odds": 3.28,
+          "away_odds": 1.89
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:77399378",
           "event_league_id": null,
-          "home_odds": 3.25,
-          "draw_odds": 3.3,
-          "away_odds": 2.2
+          "home_odds": 3.75,
+          "draw_odds": 3.5,
+          "away_odds": 1.97
         }
       ]
     },
@@ -5376,7 +5424,7 @@
           "event_id": "sr:match:76735600",
           "event_league_id": null,
           "home_odds": 9.8,
-          "draw_odds": 6.25,
+          "draw_odds": 6.2,
           "away_odds": 1.24
         }
       ]
@@ -5464,16 +5512,16 @@
           "event_id": "4047924",
           "event_league_id": "28260",
           "home_odds": 14.0,
-          "draw_odds": 6.8,
-          "away_odds": 1.17
+          "draw_odds": 6.6,
+          "away_odds": 1.18
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76735606",
           "event_league_id": null,
-          "home_odds": 14.5,
-          "draw_odds": 7.0,
-          "away_odds": 1.18
+          "home_odds": 14.0,
+          "draw_odds": 6.8,
+          "away_odds": 1.19
         }
       ]
     },
@@ -5521,7 +5569,7 @@
           "event_league_id": null,
           "home_odds": 2.3,
           "draw_odds": 3.5,
-          "away_odds": 2.9
+          "away_odds": 2.95
         }
       ]
     },
@@ -5543,9 +5591,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76735618",
           "event_league_id": null,
-          "home_odds": 1.55,
-          "draw_odds": 4.25,
-          "away_odds": 5.2
+          "home_odds": 1.56,
+          "draw_odds": 4.3,
+          "away_odds": 5.3
         }
       ]
     },
@@ -5559,17 +5607,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4047928",
           "event_league_id": "28260",
-          "home_odds": 12.0,
-          "draw_odds": 7.4,
-          "away_odds": 1.17
+          "home_odds": 14.0,
+          "draw_odds": 6.6,
+          "away_odds": 1.18
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76735620",
           "event_league_id": null,
-          "home_odds": 12.5,
-          "draw_odds": 7.4,
-          "away_odds": 1.17
+          "home_odds": 14.0,
+          "draw_odds": 6.8,
+          "away_odds": 1.19
         }
       ]
     },
@@ -5591,9 +5639,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76735608",
           "event_league_id": null,
-          "home_odds": 1.46,
-          "draw_odds": 4.4,
-          "away_odds": 6.3
+          "home_odds": 1.47,
+          "draw_odds": 4.5,
+          "away_odds": 6.4
         }
       ]
     },
@@ -5607,7 +5655,7 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4047949",
           "event_league_id": "28260",
-          "home_odds": 24.0,
+          "home_odds": 25.0,
           "draw_odds": 14.0,
           "away_odds": 1.06
         },
@@ -5615,57 +5663,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76735614",
           "event_league_id": null,
-          "home_odds": 24.0,
-          "draw_odds": 12.5,
-          "away_odds": 1.05
-        }
-      ]
-    },
-    {
-      "home_team": "Dijon FCO",
-      "away_team": "FC Nantes",
-      "league": "Ligue 2",
-      "start_time": 1798912800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3987223",
-          "event_league_id": "27803",
-          "home_odds": 2.6,
-          "draw_odds": 3.3,
-          "away_odds": 2.65
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781458199",
-          "event_league_id": 12829,
-          "home_odds": 2.61,
-          "draw_odds": 3.28,
-          "away_odds": 2.59
-        }
-      ]
-    },
-    {
-      "home_team": "Rodez Aveyron Football",
-      "away_team": "Red Star FC",
-      "league": "Ligue 2",
-      "start_time": 1798912800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3987228",
-          "event_league_id": "27803",
-          "home_odds": 2.51,
-          "draw_odds": 3.45,
-          "away_odds": 2.6
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72037522",
-          "event_league_id": null,
-          "home_odds": 2.55,
-          "draw_odds": 3.5,
-          "away_odds": 2.65
+          "home_odds": 26.0,
+          "draw_odds": 13.0,
+          "away_odds": 1.06
         }
       ]
     },
@@ -6087,8 +6087,8 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3990256",
           "event_league_id": "27784",
-          "home_odds": 1.18,
-          "draw_odds": 7.2,
+          "home_odds": 1.19,
+          "draw_odds": 7.0,
           "away_odds": 12.0
         },
         {
@@ -6096,8 +6096,8 @@
           "event_id": "sr:match:72041338",
           "event_league_id": null,
           "home_odds": 1.19,
-          "draw_odds": 7.33,
-          "away_odds": 12.41
+          "draw_odds": 7.2,
+          "away_odds": 11.94
         }
       ]
     },
@@ -6122,6 +6122,30 @@
           "home_odds": 2.21,
           "draw_odds": 3.67,
           "away_odds": 2.98
+        }
+      ]
+    },
+    {
+      "home_team": "Jong PSV Eindhoven YOUTH",
+      "away_team": "Almere City FC",
+      "league": "Netherlands Eerste Divisie",
+      "start_time": 1799434800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4046196",
+          "event_league_id": "27783",
+          "home_odds": 3.9,
+          "draw_odds": 4.6,
+          "away_odds": 1.62
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72044948",
+          "event_league_id": null,
+          "home_odds": 4.0,
+          "draw_odds": 4.7,
+          "away_odds": 1.65
         }
       ]
     },
@@ -6222,30 +6246,6 @@
       ]
     },
     {
-      "home_team": "Jong PSV Eindhoven YOUTH",
-      "away_team": "Almere City FC",
-      "league": "Netherlands Eerste Divisie",
-      "start_time": 1799434800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4046196",
-          "event_league_id": "27783",
-          "home_odds": 3.9,
-          "draw_odds": 4.6,
-          "away_odds": 1.62
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72044948",
-          "event_league_id": null,
-          "home_odds": 4.0,
-          "draw_odds": 4.7,
-          "away_odds": 1.65
-        }
-      ]
-    },
-    {
       "home_team": "Moreirense FC",
       "away_team": "Academico de Viseu FC",
       "league": "Portugal Liga Portugal",
@@ -6311,9 +6311,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:77245936",
           "event_league_id": null,
-          "home_odds": 2.15,
-          "draw_odds": 3.51,
-          "away_odds": 3.34
+          "home_odds": 2.18,
+          "draw_odds": 3.58,
+          "away_odds": 3.42
         }
       ]
     },
@@ -6407,9 +6407,9 @@
           "bookmaker": "1xBet Ghana",
           "event_id": "784265950",
           "event_league_id": 16819,
-          "home_odds": 23.0,
-          "draw_odds": 12.9,
-          "away_odds": 1.053
+          "home_odds": 21.0,
+          "draw_odds": 13.1,
+          "away_odds": 1.055
         }
       ]
     },
@@ -6423,17 +6423,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3992788",
           "event_league_id": "27731",
-          "home_odds": 2.2,
-          "draw_odds": 3.2,
-          "away_odds": 3.1
+          "home_odds": 2.31,
+          "draw_odds": 3.3,
+          "away_odds": 2.85
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "784259814",
           "event_league_id": 16819,
-          "home_odds": 2.246,
-          "draw_odds": 3.32,
-          "away_odds": 3.09
+          "home_odds": 2.384,
+          "draw_odds": 3.29,
+          "away_odds": 2.886
         }
       ]
     },
@@ -6482,6 +6482,390 @@
           "home_odds": 2.47,
           "draw_odds": 3.53,
           "away_odds": 2.84
+        }
+      ]
+    },
+    {
+      "home_team": "St Johnstone FC",
+      "away_team": "Falkirk FC",
+      "league": "Scottish Premiership",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050509",
+          "event_league_id": "27819",
+          "home_odds": 2.23,
+          "draw_odds": 3.45,
+          "away_odds": 3.0
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72201836",
+          "event_league_id": null,
+          "home_odds": 2.26,
+          "draw_odds": 3.52,
+          "away_odds": 3.08
+        }
+      ]
+    },
+    {
+      "home_team": "Hibernian FC",
+      "away_team": "Motherwell FC",
+      "league": "Scottish Premiership",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050510",
+          "event_league_id": "27819",
+          "home_odds": 2.06,
+          "draw_odds": 3.25,
+          "away_odds": 3.6
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72201832",
+          "event_league_id": null,
+          "home_odds": 2.1,
+          "draw_odds": 3.31,
+          "away_odds": 3.69
+        }
+      ]
+    },
+    {
+      "home_team": "Aberdeen FC",
+      "away_team": "Heart of Midlothian FC",
+      "league": "Scottish Premiership",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050511",
+          "event_league_id": "27819",
+          "home_odds": 4.4,
+          "draw_odds": 3.95,
+          "away_odds": 1.7
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72201826",
+          "event_league_id": null,
+          "home_odds": 4.49,
+          "draw_odds": 4.07,
+          "away_odds": 1.72
+        }
+      ]
+    },
+    {
+      "home_team": "Kilmarnock FC",
+      "away_team": "St Mirren FC",
+      "league": "Scottish Premiership",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050512",
+          "event_league_id": "27819",
+          "home_odds": 1.9,
+          "draw_odds": 3.8,
+          "away_odds": 3.55
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72201834",
+          "event_league_id": null,
+          "home_odds": 1.93,
+          "draw_odds": 3.91,
+          "away_odds": 3.62
+        }
+      ]
+    },
+    {
+      "home_team": "Dundee United",
+      "away_team": "Heart of Midlothian FC",
+      "league": "Scottish Premiership",
+      "start_time": 1799783100,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050529",
+          "event_league_id": "27819",
+          "home_odds": 3.65,
+          "draw_odds": 4.0,
+          "away_odds": 1.83
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:76792316",
+          "event_league_id": null,
+          "home_odds": 3.71,
+          "draw_odds": 4.02,
+          "away_odds": 1.84
+        }
+      ]
+    },
+    {
+      "home_team": "Inverness Caledonian Thistle FC",
+      "away_team": "Raith Rovers FC",
+      "league": "Scotland Championship",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050518",
+          "event_league_id": "27786",
+          "home_odds": 2.0,
+          "draw_odds": 3.35,
+          "away_odds": 3.45
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72202804",
+          "event_league_id": null,
+          "home_odds": 2.05,
+          "draw_odds": 3.4,
+          "away_odds": 3.5
+        }
+      ]
+    },
+    {
+      "home_team": "Ross County FC",
+      "away_team": "East Kilbride FC",
+      "league": "Scotland League 1",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050520",
+          "event_league_id": "28128",
+          "home_odds": 1.55,
+          "draw_odds": 4.3,
+          "away_odds": 4.7
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72204054",
+          "event_league_id": null,
+          "home_odds": 1.56,
+          "draw_odds": 4.4,
+          "away_odds": 4.75
+        }
+      ]
+    },
+    {
+      "home_team": "Hamilton Academical FC",
+      "away_team": "Queen of The South FC",
+      "league": "Scotland League 1",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050521",
+          "event_league_id": "28128",
+          "home_odds": 1.35,
+          "draw_odds": 4.9,
+          "away_odds": 7.0
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72204052",
+          "event_league_id": null,
+          "home_odds": 1.36,
+          "draw_odds": 4.9,
+          "away_odds": 7.1
+        }
+      ]
+    },
+    {
+      "home_team": "East Fife FC",
+      "away_team": "Montrose FC",
+      "league": "Scotland League 1",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050522",
+          "event_league_id": "28128",
+          "home_odds": 2.2,
+          "draw_odds": 3.6,
+          "away_odds": 2.8
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72204050",
+          "event_league_id": null,
+          "home_odds": 2.2,
+          "draw_odds": 3.6,
+          "away_odds": 2.85
+        }
+      ]
+    },
+    {
+      "home_team": "Cove Rangers FC",
+      "away_team": "Airdrieonians FC",
+      "league": "Scotland League 1",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050523",
+          "event_league_id": "28128",
+          "home_odds": 2.65,
+          "draw_odds": 3.55,
+          "away_odds": 2.3
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72204048",
+          "event_league_id": null,
+          "home_odds": 2.7,
+          "draw_odds": 3.6,
+          "away_odds": 2.3
+        }
+      ]
+    },
+    {
+      "home_team": "Alloa Athletic FC",
+      "away_team": "Peterhead FC",
+      "league": "Scotland League 1",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050524",
+          "event_league_id": "28128",
+          "home_odds": 2.44,
+          "draw_odds": 3.35,
+          "away_odds": 2.6
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72204046",
+          "event_league_id": null,
+          "home_odds": 2.45,
+          "draw_odds": 3.4,
+          "away_odds": 2.65
+        }
+      ]
+    },
+    {
+      "home_team": "Stranraer FC",
+      "away_team": "Kelty Hearts FC",
+      "league": "Scotland League 2",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050504",
+          "event_league_id": "28129",
+          "home_odds": 1.55,
+          "draw_odds": 4.2,
+          "away_odds": 4.5
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72204410",
+          "event_league_id": null,
+          "home_odds": 1.56,
+          "draw_odds": 4.3,
+          "away_odds": 4.6
+        }
+      ]
+    },
+    {
+      "home_team": "Spartans FC",
+      "away_team": "Forfar Athletic FC",
+      "league": "Scotland League 2",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050505",
+          "event_league_id": "28129",
+          "home_odds": 1.62,
+          "draw_odds": 4.1,
+          "away_odds": 4.3
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72204412",
+          "event_league_id": null,
+          "home_odds": 1.63,
+          "draw_odds": 4.1,
+          "away_odds": 4.3
+        }
+      ]
+    },
+    {
+      "home_team": "Elgin City FC",
+      "away_team": "Stirling Albion FC",
+      "league": "Scotland League 2",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050506",
+          "event_league_id": "28129",
+          "home_odds": 1.63,
+          "draw_odds": 3.95,
+          "away_odds": 4.2
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72204408",
+          "event_league_id": null,
+          "home_odds": 1.64,
+          "draw_odds": 4.0,
+          "away_odds": 4.3
+        }
+      ]
+    },
+    {
+      "home_team": "Dumbarton FC",
+      "away_team": "Edinburgh City FC",
+      "league": "Scotland League 2",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050507",
+          "event_league_id": "28129",
+          "home_odds": 2.12,
+          "draw_odds": 3.65,
+          "away_odds": 2.85
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72204406",
+          "event_league_id": null,
+          "home_odds": 2.15,
+          "draw_odds": 3.7,
+          "away_odds": 2.85
+        }
+      ]
+    },
+    {
+      "home_team": "Annan Athletic FC",
+      "away_team": "Clyde FC",
+      "league": "Scotland League 2",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4050508",
+          "event_league_id": "28129",
+          "home_odds": 4.0,
+          "draw_odds": 3.85,
+          "away_odds": 1.69
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72204404",
+          "event_league_id": null,
+          "home_odds": 4.1,
+          "draw_odds": 3.9,
+          "away_odds": 1.7
         }
       ]
     },
@@ -6630,6 +7014,30 @@
       ]
     },
     {
+      "home_team": "North EC MG",
+      "away_team": "Urt MG",
+      "league": "Brazil Mineiro, Modulo I",
+      "start_time": 1799013600,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4049151",
+          "event_league_id": "28502",
+          "home_odds": 1.95,
+          "draw_odds": 2.9,
+          "away_odds": 3.95
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77060846",
+          "event_league_id": null,
+          "home_odds": 1.97,
+          "draw_odds": 2.95,
+          "away_odds": 4.0
+        }
+      ]
+    },
+    {
       "home_team": "Parana Clube PR",
       "away_team": "Paranavai PR",
       "league": "Brazil Paranaense, 1 Divisao",
@@ -6639,17 +7047,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4039031",
           "event_league_id": "28466",
-          "home_odds": 1.58,
-          "draw_odds": 3.6,
-          "away_odds": 5.0
+          "home_odds": 1.65,
+          "draw_odds": 3.4,
+          "away_odds": 4.7
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:77244414",
           "event_league_id": null,
-          "home_odds": 1.59,
-          "draw_odds": 3.7,
-          "away_odds": 5.1
+          "home_odds": 1.66,
+          "draw_odds": 3.5,
+          "away_odds": 4.75
         }
       ]
     },
@@ -6687,65 +7095,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4041440",
           "event_league_id": "41280",
-          "home_odds": 1.45,
-          "draw_odds": 4.1,
-          "away_odds": 5.6
+          "home_odds": 1.76,
+          "draw_odds": 3.9,
+          "away_odds": 3.45
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:75619194",
           "event_league_id": null,
-          "home_odds": 1.46,
-          "draw_odds": 4.2,
-          "away_odds": 5.8
-        }
-      ]
-    },
-    {
-      "home_team": "Unisport Du Haut Nkam",
-      "away_team": "Stade Renard",
-      "league": "Cameroon Elite One",
-      "start_time": 1798912800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4041442",
-          "event_league_id": "41280",
-          "home_odds": 1.58,
-          "draw_odds": 3.5,
-          "away_odds": 5.2
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:75619196",
-          "event_league_id": null,
-          "home_odds": 1.59,
-          "draw_odds": 3.5,
-          "away_odds": 5.3
-        }
-      ]
-    },
-    {
-      "home_team": "Nea Salamina Famagusta",
-      "away_team": "AEL Limassol",
-      "league": "Cyprus 1st Division",
-      "start_time": 1798909200,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3979228",
-          "event_league_id": "27775",
-          "home_odds": 2.85,
-          "draw_odds": 3.15,
-          "away_odds": 2.35
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:73160566",
-          "event_league_id": null,
-          "home_odds": 2.9,
-          "draw_odds": 3.2,
-          "away_odds": 2.4
+          "home_odds": 1.55,
+          "draw_odds": 4.0,
+          "away_odds": 4.9
         }
       ]
     },
@@ -6815,9 +7175,177 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:73160556",
           "event_league_id": null,
-          "home_odds": 3.7,
+          "home_odds": 3.75,
           "draw_odds": 3.6,
-          "away_odds": 1.87
+          "away_odds": 1.89
+        }
+      ]
+    },
+    {
+      "home_team": "APO Levadiakos FC",
+      "away_team": "OFI Crete",
+      "league": "Greece Super League",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "3999499",
+          "event_league_id": "27806",
+          "home_odds": 2.44,
+          "draw_odds": 3.15,
+          "away_odds": 2.9
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72936212",
+          "event_league_id": null,
+          "home_odds": 2.45,
+          "draw_odds": 3.2,
+          "away_odds": 2.95
+        }
+      ]
+    },
+    {
+      "home_team": "AEK Athens",
+      "away_team": "Atromitos Athinon",
+      "league": "Greece Super League",
+      "start_time": 1799514000,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "3999500",
+          "event_league_id": "27806",
+          "home_odds": 1.19,
+          "draw_odds": 6.6,
+          "away_odds": 13.0
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72936206",
+          "event_league_id": null,
+          "home_odds": 1.19,
+          "draw_odds": 6.8,
+          "away_odds": 13.5
+        }
+      ]
+    },
+    {
+      "home_team": "PAE PS Kalamata",
+      "away_team": "Olympiacos Piraeus",
+      "league": "Greece Super League",
+      "start_time": 1799515800,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "3999501",
+          "event_league_id": "27806",
+          "home_odds": 11.0,
+          "draw_odds": 5.8,
+          "away_odds": 1.25
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72936210",
+          "event_league_id": null,
+          "home_odds": 11.0,
+          "draw_odds": 5.9,
+          "away_odds": 1.25
+        }
+      ]
+    },
+    {
+      "home_team": "P.O.T Iraklis",
+      "away_team": "Volos NPS",
+      "league": "Greece Super League",
+      "start_time": 1799517600,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "3999502",
+          "event_league_id": "27806",
+          "home_odds": 1.86,
+          "draw_odds": 3.4,
+          "away_odds": 4.2
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72936214",
+          "event_league_id": null,
+          "home_odds": 1.88,
+          "draw_odds": 3.5,
+          "away_odds": 4.2
+        }
+      ]
+    },
+    {
+      "home_team": "Asteras Tripolis",
+      "away_team": "Panathinaikos Athens",
+      "league": "Greece Super League",
+      "start_time": 1799593200,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "3999503",
+          "event_league_id": "27806",
+          "home_odds": 9.6,
+          "draw_odds": 5.2,
+          "away_odds": 1.29
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72936204",
+          "event_league_id": null,
+          "home_odds": 9.5,
+          "draw_odds": 5.2,
+          "away_odds": 1.29
+        }
+      ]
+    },
+    {
+      "home_team": "Panaitolikos Agrinio",
+      "away_team": "AE Kifisia FC",
+      "league": "Greece Super League",
+      "start_time": 1799602200,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "3999505",
+          "event_league_id": "27806",
+          "home_odds": 3.0,
+          "draw_odds": 3.25,
+          "away_odds": 2.31
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72936216",
+          "event_league_id": null,
+          "home_odds": 3.0,
+          "draw_odds": 3.25,
+          "away_odds": 2.3
+        }
+      ]
+    },
+    {
+      "home_team": "Volos NPS",
+      "away_team": "Aris Thessaloniki",
+      "league": "Greece Super League",
+      "start_time": 1800291600,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4035625",
+          "event_league_id": "27806",
+          "home_odds": 4.6,
+          "draw_odds": 3.3,
+          "away_odds": 1.82
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72936222",
+          "event_league_id": null,
+          "home_odds": 4.6,
+          "draw_odds": 3.3,
+          "away_odds": 1.82
         }
       ]
     },
@@ -6942,174 +7470,6 @@
       ]
     },
     {
-      "home_team": "Volos NPS",
-      "away_team": "Aris Thessaloniki",
-      "league": "Greece Super League",
-      "start_time": 1800291600,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4035625",
-          "event_league_id": "27806",
-          "home_odds": 4.6,
-          "draw_odds": 3.3,
-          "away_odds": 1.82
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72936222",
-          "event_league_id": null,
-          "home_odds": 4.6,
-          "draw_odds": 3.3,
-          "away_odds": 1.82
-        }
-      ]
-    },
-    {
-      "home_team": "APO Levadiakos FC",
-      "away_team": "OFI Crete",
-      "league": "Greece Super League",
-      "start_time": 1799506800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3999499",
-          "event_league_id": "27806",
-          "home_odds": 2.44,
-          "draw_odds": 3.15,
-          "away_odds": 2.9
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72936212",
-          "event_league_id": null,
-          "home_odds": 2.45,
-          "draw_odds": 3.2,
-          "away_odds": 2.95
-        }
-      ]
-    },
-    {
-      "home_team": "AEK Athens",
-      "away_team": "Atromitos Athinon",
-      "league": "Greece Super League",
-      "start_time": 1799514000,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3999500",
-          "event_league_id": "27806",
-          "home_odds": 1.19,
-          "draw_odds": 6.6,
-          "away_odds": 13.0
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72936206",
-          "event_league_id": null,
-          "home_odds": 1.19,
-          "draw_odds": 6.6,
-          "away_odds": 13.0
-        }
-      ]
-    },
-    {
-      "home_team": "PAE PS Kalamata",
-      "away_team": "Olympiacos Piraeus",
-      "league": "Greece Super League",
-      "start_time": 1799515800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3999501",
-          "event_league_id": "27806",
-          "home_odds": 10.0,
-          "draw_odds": 5.6,
-          "away_odds": 1.26
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72936210",
-          "event_league_id": null,
-          "home_odds": 10.5,
-          "draw_odds": 5.6,
-          "away_odds": 1.26
-        }
-      ]
-    },
-    {
-      "home_team": "P.O.T Iraklis",
-      "away_team": "Volos NPS",
-      "league": "Greece Super League",
-      "start_time": 1799517600,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3999502",
-          "event_league_id": "27806",
-          "home_odds": 1.86,
-          "draw_odds": 3.4,
-          "away_odds": 4.2
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72936214",
-          "event_league_id": null,
-          "home_odds": 1.86,
-          "draw_odds": 3.4,
-          "away_odds": 4.2
-        }
-      ]
-    },
-    {
-      "home_team": "Asteras Tripolis",
-      "away_team": "Panathinaikos Athens",
-      "league": "Greece Super League",
-      "start_time": 1799593200,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3999503",
-          "event_league_id": "27806",
-          "home_odds": 9.6,
-          "draw_odds": 5.2,
-          "away_odds": 1.29
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72936204",
-          "event_league_id": null,
-          "home_odds": 9.5,
-          "draw_odds": 5.2,
-          "away_odds": 1.29
-        }
-      ]
-    },
-    {
-      "home_team": "Panaitolikos Agrinio",
-      "away_team": "AE Kifisia FC",
-      "league": "Greece Super League",
-      "start_time": 1799602200,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "3999505",
-          "event_league_id": "27806",
-          "home_odds": 3.0,
-          "draw_odds": 3.25,
-          "away_odds": 2.31
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72936216",
-          "event_league_id": null,
-          "home_odds": 3.0,
-          "draw_odds": 3.25,
-          "away_odds": 2.3
-        }
-      ]
-    },
-    {
       "home_team": "AEK Athens",
       "away_team": "Aris Thessaloniki",
       "league": "Greece Greece Cup",
@@ -7191,9 +7551,9 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3975960",
           "event_league_id": "29065",
-          "home_odds": 1.43,
-          "draw_odds": 4.4,
-          "away_odds": 5.8
+          "home_odds": 1.45,
+          "draw_odds": 4.3,
+          "away_odds": 5.6
         },
         {
           "bookmaker": "1xBet Ghana",
@@ -7215,17 +7575,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "3975961",
           "event_league_id": "29065",
-          "home_odds": 3.35,
-          "draw_odds": 3.35,
-          "away_odds": 1.99
+          "home_odds": 2.8,
+          "draw_odds": 3.3,
+          "away_odds": 2.28
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "784150753",
           "event_league_id": 253537,
-          "home_odds": 3.165,
-          "draw_odds": 3.2,
-          "away_odds": 2.08
+          "home_odds": 2.866,
+          "draw_odds": 3.125,
+          "away_odds": 2.27
         }
       ]
     },
@@ -7278,6 +7638,30 @@
       ]
     },
     {
+      "home_team": "Red Lions",
+      "away_team": "Malawi Armed Forces College FC",
+      "league": "Malawi Super League",
+      "start_time": 1798979400,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4041393",
+          "event_league_id": "30200",
+          "home_odds": 1.94,
+          "draw_odds": 3.0,
+          "away_odds": 3.85
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:70381828",
+          "event_league_id": null,
+          "home_odds": 1.96,
+          "draw_odds": 3.0,
+          "away_odds": 3.9
+        }
+      ]
+    },
+    {
       "home_team": "Masters FC",
       "away_team": "Moyale Barracks",
       "league": "Malawi Super League",
@@ -7326,26 +7710,26 @@
       ]
     },
     {
-      "home_team": "Red Lions",
-      "away_team": "Malawi Armed Forces College FC",
-      "league": "Malawi Super League",
-      "start_time": 1798979400,
+      "home_team": "Brunei DPMM FC",
+      "away_team": "Penang FA",
+      "league": "Malaysia Super League",
+      "start_time": 1798978500,
       "odds": [
         {
           "bookmaker": "SoccaBet Ghana",
-          "event_id": "4041393",
-          "event_league_id": "30200",
-          "home_odds": 1.94,
-          "draw_odds": 3.0,
-          "away_odds": 3.85
+          "event_id": "4046865",
+          "event_league_id": "29951",
+          "home_odds": 1.52,
+          "draw_odds": 4.1,
+          "away_odds": 5.0
         },
         {
           "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:70381828",
+          "event_id": "sr:match:73062490",
           "event_league_id": null,
-          "home_odds": 1.96,
-          "draw_odds": 3.0,
-          "away_odds": 3.9
+          "home_odds": 1.52,
+          "draw_odds": 4.1,
+          "away_odds": 5.0
         }
       ]
     },
@@ -7359,17 +7743,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4041388",
           "event_league_id": "29951",
-          "home_odds": 1.88,
-          "draw_odds": 3.6,
-          "away_odds": 3.4
+          "home_odds": 2.21,
+          "draw_odds": 3.3,
+          "away_odds": 2.9
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:73062492",
           "event_league_id": null,
-          "home_odds": 1.88,
-          "draw_odds": 3.6,
-          "away_odds": 3.4
+          "home_odds": 2.2,
+          "draw_odds": 3.33,
+          "away_odds": 2.9
         }
       ]
     },
@@ -7591,30 +7975,6 @@
     },
     {
       "home_team": "Glentoran FC",
-      "away_team": "Cliftonville FC",
-      "league": "Northern Ireland Premiership",
-      "start_time": 1798912800,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4033336",
-          "event_league_id": "27804",
-          "home_odds": 1.78,
-          "draw_odds": 3.7,
-          "away_odds": 3.9
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72346514",
-          "event_league_id": null,
-          "home_odds": 1.8,
-          "draw_odds": 3.8,
-          "away_odds": 4.0
-        }
-      ]
-    },
-    {
-      "home_team": "Glentoran FC",
       "away_team": "Ballymena United",
       "league": "Northern Ireland Premiership",
       "start_time": 1799178300,
@@ -7623,17 +7983,41 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4040693",
           "event_league_id": "27804",
-          "home_odds": 1.6,
-          "draw_odds": 3.95,
-          "away_odds": 4.7
+          "home_odds": 1.69,
+          "draw_odds": 3.7,
+          "away_odds": 4.4
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:78114808",
           "event_league_id": null,
-          "home_odds": 1.61,
-          "draw_odds": 4.0,
-          "away_odds": 4.8
+          "home_odds": 1.7,
+          "draw_odds": 3.75,
+          "away_odds": 4.4
+        }
+      ]
+    },
+    {
+      "home_team": "Al Shabab",
+      "away_team": "AL Nasr SC",
+      "league": "Oman Omani League",
+      "start_time": 1798980600,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4049146",
+          "event_league_id": "28433",
+          "home_odds": 2.06,
+          "draw_odds": 3.1,
+          "away_odds": 3.45
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:78353172",
+          "event_league_id": null,
+          "home_odds": 2.05,
+          "draw_odds": 3.1,
+          "away_odds": 3.4
         }
       ]
     },
@@ -7647,17 +8031,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4046967",
           "event_league_id": "28433",
-          "home_odds": 1.58,
-          "draw_odds": 3.6,
-          "away_odds": 5.2
+          "home_odds": 1.64,
+          "draw_odds": 3.45,
+          "away_odds": 5.0
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:78353176",
           "event_league_id": null,
-          "home_odds": 1.58,
-          "draw_odds": 3.6,
-          "away_odds": 5.2
+          "home_odds": 1.64,
+          "draw_odds": 3.4,
+          "away_odds": 5.0
         }
       ]
     },
@@ -7710,30 +8094,6 @@
       ]
     },
     {
-      "home_team": "CD Guarnizo",
-      "away_team": "CD Barquereno",
-      "league": "Spain Amateur Tercera Federacion, Group 3",
-      "start_time": 1798973100,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4043036",
-          "event_league_id": "44480",
-          "home_odds": 1.68,
-          "draw_odds": 3.55,
-          "away_odds": 4.5
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:73556858",
-          "event_league_id": null,
-          "home_odds": 1.68,
-          "draw_odds": 3.6,
-          "away_odds": 4.5
-        }
-      ]
-    },
-    {
       "home_team": "CD Elemental Atletico Mineros",
       "away_team": "CF Vimenor",
       "league": "Spain Amateur Tercera Federacion, Group 3",
@@ -7778,6 +8138,30 @@
           "home_odds": 1.37,
           "draw_odds": 4.3,
           "away_odds": 7.2
+        }
+      ]
+    },
+    {
+      "home_team": "CD Guarnizo",
+      "away_team": "CD Barquereno",
+      "league": "Spain Amateur Tercera Federacion, Group 3",
+      "start_time": 1798973100,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4043036",
+          "event_league_id": "44480",
+          "home_odds": 1.68,
+          "draw_odds": 3.55,
+          "away_odds": 4.5
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:73556858",
+          "event_league_id": null,
+          "home_odds": 1.68,
+          "draw_odds": 3.6,
+          "away_odds": 4.5
         }
       ]
     },
@@ -7878,54 +8262,6 @@
       ]
     },
     {
-      "home_team": "Cordoba CF B",
-      "away_team": "CD Egabrense",
-      "league": "Spain Amateur Tercera Federacion, Group 10",
-      "start_time": 1798970400,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4045562",
-          "event_league_id": "44421",
-          "home_odds": 2.12,
-          "draw_odds": 3.3,
-          "away_odds": 3.05
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:73583732",
-          "event_league_id": null,
-          "home_odds": 2.1,
-          "draw_odds": 3.3,
-          "away_odds": 3.1
-        }
-      ]
-    },
-    {
-      "home_team": "Cadiz CF Mirandilla",
-      "away_team": "UD Tomares",
-      "league": "Spain Amateur Tercera Federacion, Group 10",
-      "start_time": 1798974000,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4045563",
-          "event_league_id": "44421",
-          "home_odds": 2.01,
-          "draw_odds": 3.15,
-          "away_odds": 3.5
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:73583728",
-          "event_league_id": null,
-          "home_odds": 2.0,
-          "draw_odds": 3.2,
-          "away_odds": 3.5
-        }
-      ]
-    },
-    {
       "home_team": "Bollullos CF",
       "away_team": "Atletico Onubense",
       "league": "Spain Amateur Tercera Federacion, Group 10",
@@ -7935,17 +8271,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4041401",
           "event_league_id": "44421",
-          "home_odds": 1.52,
-          "draw_odds": 3.75,
-          "away_odds": 5.6
+          "home_odds": 1.59,
+          "draw_odds": 3.6,
+          "away_odds": 5.2
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:73583740",
           "event_league_id": null,
-          "home_odds": 1.52,
-          "draw_odds": 3.75,
-          "away_odds": 5.7
+          "home_odds": 1.59,
+          "draw_odds": 3.6,
+          "away_odds": 5.2
         }
       ]
     },
@@ -7983,17 +8319,17 @@
           "bookmaker": "SoccaBet Ghana",
           "event_id": "4041403",
           "event_league_id": "44421",
-          "home_odds": 1.4,
-          "draw_odds": 3.95,
-          "away_odds": 7.4
+          "home_odds": 1.52,
+          "draw_odds": 3.7,
+          "away_odds": 5.8
         },
         {
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:73583730",
           "event_league_id": null,
-          "home_odds": 1.4,
-          "draw_odds": 4.0,
-          "away_odds": 7.5
+          "home_odds": 1.52,
+          "draw_odds": 3.7,
+          "away_odds": 5.9
         }
       ]
     },
@@ -8042,6 +8378,54 @@
           "home_odds": 2.15,
           "draw_odds": 3.2,
           "away_odds": 3.1
+        }
+      ]
+    },
+    {
+      "home_team": "Cordoba CF B",
+      "away_team": "CD Egabrense",
+      "league": "Spain Amateur Tercera Federacion, Group 10",
+      "start_time": 1798970400,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4045562",
+          "event_league_id": "44421",
+          "home_odds": 2.17,
+          "draw_odds": 3.25,
+          "away_odds": 3.0
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:73583732",
+          "event_league_id": null,
+          "home_odds": 2.15,
+          "draw_odds": 3.25,
+          "away_odds": 3.0
+        }
+      ]
+    },
+    {
+      "home_team": "Cadiz CF Mirandilla",
+      "away_team": "UD Tomares",
+      "league": "Spain Amateur Tercera Federacion, Group 10",
+      "start_time": 1798974000,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4045563",
+          "event_league_id": "44421",
+          "home_odds": 2.08,
+          "draw_odds": 3.05,
+          "away_odds": 3.4
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:73583728",
+          "event_league_id": null,
+          "home_odds": 2.1,
+          "draw_odds": 3.1,
+          "away_odds": 3.4
         }
       ]
     },
@@ -8238,30 +8622,6 @@
       ]
     },
     {
-      "home_team": "FC Baniyas",
-      "away_team": "Sharjah FC",
-      "league": "United Arab Emirates Arabian Gulf League",
-      "start_time": 1798980900,
-      "odds": [
-        {
-          "bookmaker": "SoccaBet Ghana",
-          "event_id": "4041420",
-          "event_league_id": "28490",
-          "home_odds": 3.8,
-          "draw_odds": 3.5,
-          "away_odds": 1.81
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77878592",
-          "event_league_id": null,
-          "home_odds": 3.9,
-          "draw_odds": 3.6,
-          "away_odds": 1.83
-        }
-      ]
-    },
-    {
       "home_team": "Al Wahda FC",
       "away_team": "Al Jazira",
       "league": "United Arab Emirates Arabian Gulf League",
@@ -8279,9 +8639,33 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:77277944",
           "event_league_id": null,
-          "home_odds": 3.8,
+          "home_odds": 4.0,
           "draw_odds": 3.75,
-          "away_odds": 1.82
+          "away_odds": 1.79
+        }
+      ]
+    },
+    {
+      "home_team": "FC Baniyas",
+      "away_team": "Sharjah FC",
+      "league": "United Arab Emirates Arabian Gulf League",
+      "start_time": 1798980900,
+      "odds": [
+        {
+          "bookmaker": "SoccaBet Ghana",
+          "event_id": "4041420",
+          "event_league_id": "28490",
+          "home_odds": 3.85,
+          "draw_odds": 3.6,
+          "away_odds": 1.77
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77878592",
+          "event_league_id": null,
+          "home_odds": 4.0,
+          "draw_odds": 3.7,
+          "away_odds": 1.8
         }
       ]
     },
@@ -8334,30 +8718,6 @@
       ]
     },
     {
-      "home_team": "Dijon",
-      "away_team": "Nantes",
-      "league": "Ligue 2",
-      "start_time": 1798912800,
-      "odds": [
-        {
-          "bookmaker": "Betway Ghana",
-          "event_id": "72037510",
-          "event_league_id": null,
-          "home_odds": 2.6,
-          "draw_odds": 3.35,
-          "away_odds": 2.55
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72037510",
-          "event_league_id": null,
-          "home_odds": 2.6,
-          "draw_odds": 3.33,
-          "away_odds": 2.65
-        }
-      ]
-    },
-    {
       "home_team": "Les Genets",
       "away_team": "Annecy",
       "league": "Coupe de France",
@@ -8375,9 +8735,9 @@
           "bookmaker": "1xBet Ghana",
           "event_id": "784204232",
           "event_league_id": 119241,
-          "home_odds": 24.0,
-          "draw_odds": 9.25,
-          "away_odds": 1.155
+          "home_odds": 16.5,
+          "draw_odds": 7.95,
+          "away_odds": 1.203
         }
       ]
     },
@@ -8399,9 +8759,9 @@
           "bookmaker": "1xBet Ghana",
           "event_id": "784204241",
           "event_league_id": 119241,
-          "home_odds": 4.915,
-          "draw_odds": 3.87,
-          "away_odds": 1.807
+          "home_odds": 4.6,
+          "draw_odds": 3.785,
+          "away_odds": 1.873
         }
       ]
     },
@@ -8423,9 +8783,9 @@
           "bookmaker": "1xBet Ghana",
           "event_id": "784204685",
           "event_league_id": 119241,
-          "home_odds": 2.579,
-          "draw_odds": 3.69,
-          "away_odds": 2.804
+          "home_odds": 2.879,
+          "draw_odds": 3.72,
+          "away_odds": 2.504
         }
       ]
     },
@@ -8487,17 +8847,17 @@
           "bookmaker": "Betway Ghana",
           "event_id": "76735614",
           "event_league_id": null,
-          "home_odds": 20,
-          "draw_odds": 11,
+          "home_odds": 21,
+          "draw_odds": 10,
           "away_odds": 1.05
         },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "784204226",
           "event_league_id": 119241,
-          "home_odds": 90.0,
-          "draw_odds": 40.0,
-          "away_odds": 1.021
+          "home_odds": 60.0,
+          "draw_odds": 28.0,
+          "away_odds": 1.037
         }
       ]
     },
@@ -8543,9 +8903,9 @@
           "bookmaker": "1xBet Ghana",
           "event_id": "784228463",
           "event_league_id": 119241,
-          "home_odds": 23.0,
-          "draw_odds": 10.4,
-          "away_odds": 1.14
+          "home_odds": 22.0,
+          "draw_odds": 10.3,
+          "away_odds": 1.145
         }
       ]
     },
@@ -8567,9 +8927,9 @@
           "bookmaker": "1xBet Ghana",
           "event_id": "784266510",
           "event_league_id": 119241,
-          "home_odds": 7.48,
-          "draw_odds": 4.385,
-          "away_odds": 1.53
+          "home_odds": 6.57,
+          "draw_odds": 4.17,
+          "away_odds": 1.604
         }
       ]
     },
@@ -8583,7 +8943,7 @@
           "bookmaker": "Betway Ghana",
           "event_id": "74741750",
           "event_league_id": null,
-          "home_odds": 1.18,
+          "home_odds": 1.19,
           "draw_odds": 6.4,
           "away_odds": 10
         },
@@ -9078,379 +9438,11 @@
       ]
     },
     {
-      "home_team": "Paris Saint-Germain (Sheva)",
-      "away_team": "Bayern (fantazer)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798923960,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215768",
-          "event_league_id": 2764505,
-          "home_odds": 1.55,
-          "draw_odds": 4.4,
-          "away_odds": 4.52
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215776",
-          "event_league_id": 2764505,
-          "home_odds": 4.52,
-          "draw_odds": 4.4,
-          "away_odds": 1.55
-        }
-      ]
-    },
-    {
-      "home_team": "Bayern (fantazer)",
-      "away_team": "Liverpool (Bob)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798921800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215750",
-          "event_league_id": 2764505,
-          "home_odds": 1.82,
-          "draw_odds": 6.5,
-          "away_odds": 2.571
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215782",
-          "event_league_id": 2764505,
-          "home_odds": 2.571,
-          "draw_odds": 6.5,
-          "away_odds": 1.82
-        }
-      ]
-    },
-    {
-      "home_team": "Atletico Madrid (Yerema)",
-      "away_team": "Bayern (fantazer)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798925580,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215760",
-          "event_league_id": 2764505,
-          "home_odds": 9.75,
-          "draw_odds": 6.0,
-          "away_odds": 1.21
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215766",
-          "event_league_id": 2764505,
-          "home_odds": 1.21,
-          "draw_odds": 6.0,
-          "away_odds": 9.75
-        }
-      ]
-    },
-    {
-      "home_team": "Liverpool (Bob)",
-      "away_team": "Paris Saint-Germain (Sheva)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798922340,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215770",
-          "event_league_id": 2764505,
-          "home_odds": 5.23,
-          "draw_odds": 5.1,
-          "away_odds": 1.41
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215758",
-          "event_league_id": 2764505,
-          "home_odds": 1.41,
-          "draw_odds": 5.1,
-          "away_odds": 5.23
-        }
-      ]
-    },
-    {
-      "home_team": "Real Madrid (Uruchi)",
-      "away_team": "Liverpool (Bob)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798923420,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215754",
-          "event_league_id": 2764505,
-          "home_odds": 4.285,
-          "draw_odds": 5.1,
-          "away_odds": 1.51
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215774",
-          "event_league_id": 2764505,
-          "home_odds": 1.51,
-          "draw_odds": 5.1,
-          "away_odds": 4.285
-        }
-      ]
-    },
-    {
-      "home_team": "Liverpool (Bob)",
-      "away_team": "Atletico Madrid (Yerema)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798923960,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215778",
-          "event_league_id": 2764505,
-          "home_odds": 1.32,
-          "draw_odds": 7.0,
-          "away_odds": 5.19
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215746",
-          "event_league_id": 2764505,
-          "home_odds": 5.19,
-          "draw_odds": 7.0,
-          "away_odds": 1.32
-        }
-      ]
-    },
-    {
-      "home_team": "Bayern (fantazer)",
-      "away_team": "Real Madrid (Uruchi)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798925040,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215780",
-          "event_league_id": 2764505,
-          "home_odds": 1.23,
-          "draw_odds": 6.5,
-          "away_odds": 7.9
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215752",
-          "event_league_id": 2764505,
-          "home_odds": 7.9,
-          "draw_odds": 6.5,
-          "away_odds": 1.23
-        }
-      ]
-    },
-    {
-      "home_team": "Paris Saint-Germain (Sheva)",
-      "away_team": "Real Madrid (Uruchi)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798922880,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215744",
-          "event_league_id": 2764505,
-          "home_odds": 1.28,
-          "draw_odds": 6.3,
-          "away_odds": 6.62
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215772",
-          "event_league_id": 2764505,
-          "home_odds": 6.62,
-          "draw_odds": 6.3,
-          "away_odds": 1.28
-        }
-      ]
-    },
-    {
-      "home_team": "Atletico Madrid (Yerema)",
-      "away_team": "Real Madrid (Uruchi)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798921800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215762",
-          "event_league_id": 2764505,
-          "home_odds": 2.28,
-          "draw_odds": 4.8,
-          "away_odds": 2.2
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215756",
-          "event_league_id": 2764505,
-          "home_odds": 2.2,
-          "draw_odds": 4.8,
-          "away_odds": 2.28
-        }
-      ]
-    },
-    {
-      "home_team": "Paris Saint-Germain (Sheva)",
-      "away_team": "Atletico Madrid (Yerema)",
-      "league": "Esoccer Battle Volta",
-      "start_time": 1798926120,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215764",
-          "event_league_id": 2764505,
-          "home_odds": 1.21,
-          "draw_odds": 8.2,
-          "away_odds": 6.92
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784215748",
-          "event_league_id": 2764505,
-          "home_odds": 6.92,
-          "draw_odds": 8.2,
-          "away_odds": 1.21
-        }
-      ]
-    },
-    {
-      "home_team": "Deportes Limache",
-      "away_team": "Nublense",
+      "home_team": "Albion Montevideo",
+      "away_team": "Racing Club de Montevideo",
       "league": "Copa Sudamericana",
-      "start_time": 1804028400,
+      "start_time": 1803506400,
       "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781492770",
-          "event_league_id": 1528791,
-          "home_odds": 4.785,
-          "draw_odds": 4.04,
-          "away_odds": 1.772
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781479868",
-          "event_league_id": 1528791,
-          "home_odds": 1.889,
-          "draw_odds": 3.92,
-          "away_odds": 4.23
-        }
-      ]
-    },
-    {
-      "home_team": "Deportes La Serena",
-      "away_team": "Universidad Catolica Santiago",
-      "league": "Copa Sudamericana",
-      "start_time": 1804028400,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781492767",
-          "event_league_id": 1528791,
-          "home_odds": 6.85,
-          "draw_odds": 5.11,
-          "away_odds": 1.473
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781479871",
-          "event_league_id": 1528791,
-          "home_odds": 1.518,
-          "draw_odds": 5.06,
-          "away_odds": 6.09
-        }
-      ]
-    },
-    {
-      "home_team": "Club Aurora",
-      "away_team": "Nacional Potosi",
-      "league": "Copa Sudamericana",
-      "start_time": 1804028400,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781492221",
-          "event_league_id": 1528791,
-          "home_odds": 4.79,
-          "draw_odds": 3.81,
-          "away_odds": 1.82
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781472782",
-          "event_league_id": 1528791,
-          "home_odds": 1.813,
-          "draw_odds": 3.81,
-          "away_odds": 4.84
-        }
-      ]
-    },
-    {
-      "home_team": "Deportivo Maldonado",
-      "away_team": "Montevideo Wanderers",
-      "league": "Copa Sudamericana",
-      "start_time": 1804028400,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781494043",
-          "event_league_id": 1528791,
-          "home_odds": 2.597,
-          "draw_odds": 3.725,
-          "away_odds": 2.725
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781480532",
-          "event_league_id": 1528791,
-          "home_odds": 2.688,
-          "draw_odds": 3.615,
-          "away_odds": 2.688
-        }
-      ]
-    },
-    {
-      "home_team": "Barcelona Sporting Club",
-      "away_team": "Guayaquil City",
-      "league": "Copa Sudamericana",
-      "start_time": 1804028400,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781493594",
-          "event_league_id": 1528791,
-          "home_odds": 1.84,
-          "draw_odds": 3.635,
-          "away_odds": 4.945
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781480523",
-          "event_league_id": 1528791,
-          "home_odds": 4.645,
-          "draw_odds": 3.51,
-          "away_odds": 1.921
-        }
-      ]
-    },
-    {
-      "home_team": "Racing Club de Montevideo",
-      "away_team": "Albion Montevideo",
-      "league": "Copa Sudamericana",
-      "start_time": 1804028400,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781494665",
-          "event_league_id": 1528791,
-          "home_odds": 2.712,
-          "draw_odds": 3.32,
-          "away_odds": 2.85
-        },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "781480514",
@@ -9458,119 +9450,47 @@
           "home_odds": 2.787,
           "draw_odds": 3.3,
           "away_odds": 2.787
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781494665",
+          "event_league_id": 1528791,
+          "home_odds": 2.712,
+          "draw_odds": 3.32,
+          "away_odds": 2.85
         }
       ]
     },
     {
-      "home_team": "Cerro Porteno",
-      "away_team": "Club Guarani",
+      "home_team": "Montevideo Wanderers",
+      "away_team": "Deportivo Maldonado",
       "league": "Copa Sudamericana",
-      "start_time": 1804028400,
+      "start_time": 1803601800,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781493603",
-          "event_league_id": 1528791,
-          "home_odds": 2.171,
-          "draw_odds": 3.81,
-          "away_odds": 3.36
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781480520",
-          "event_league_id": 1528791,
-          "home_odds": 3.39,
-          "draw_odds": 3.805,
-          "away_odds": 2.16
-        }
-      ]
-    },
-    {
-      "home_team": "Once Caldas",
-      "away_team": "Independiente Medellin",
-      "league": "Copa Sudamericana",
-      "start_time": 1804028400,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781493600",
-          "event_league_id": 1528791,
-          "home_odds": 5.0,
-          "draw_odds": 3.98,
-          "away_odds": 1.756
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781479865",
-          "event_league_id": 1528791,
-          "home_odds": 1.905,
-          "draw_odds": 3.705,
-          "away_odds": 4.425
-        }
-      ]
-    },
-    {
-      "home_team": "Liga Deportiva Universitaria de Quito",
-      "away_team": "Libertad Loja",
-      "league": "Copa Sudamericana",
-      "start_time": 1804028400,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781493611",
-          "event_league_id": 1528791,
-          "home_odds": 1.83,
-          "draw_odds": 3.805,
-          "away_odds": 4.73
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781480529",
-          "event_league_id": 1528791,
-          "home_odds": 4.54,
-          "draw_odds": 3.815,
-          "away_odds": 1.858
-        }
-      ]
-    },
-    {
-      "home_team": "Sportivo Trinidense",
-      "away_team": "Sportivo Ameliano",
-      "league": "Copa Sudamericana",
-      "start_time": 1804028400,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781493608",
-          "event_league_id": 1528791,
-          "home_odds": 2.619,
-          "draw_odds": 3.64,
-          "away_odds": 2.747
-        },
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781480517",
+          "event_id": "781480532",
           "event_league_id": 1528791,
           "home_odds": 2.688,
           "draw_odds": 3.615,
           "away_odds": 2.688
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781494043",
+          "event_league_id": 1528791,
+          "home_odds": 2.597,
+          "draw_odds": 3.725,
+          "away_odds": 2.725
         }
       ]
     },
     {
-      "home_team": "Oriente Petrolero",
-      "away_team": "Guabira",
+      "home_team": "Guabira",
+      "away_team": "Oriente Petrolero",
       "league": "Copa Sudamericana",
-      "start_time": 1804028400,
+      "start_time": 1803592800,
       "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781492773",
-          "event_league_id": 1528791,
-          "home_odds": 2.608,
-          "draw_odds": 3.68,
-          "away_odds": 2.736
-        },
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "781479862",
@@ -9578,23 +9498,119 @@
           "home_odds": 2.688,
           "draw_odds": 3.615,
           "away_odds": 2.688
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781492773",
+          "event_league_id": 1528791,
+          "home_odds": 2.608,
+          "draw_odds": 3.68,
+          "away_odds": 2.736
         }
       ]
     },
     {
-      "home_team": "Atletico Bucaramanga",
-      "away_team": "Deportivo Cali",
+      "home_team": "Libertad Loja",
+      "away_team": "Liga Deportiva Universitaria de Quito",
       "league": "Copa Sudamericana",
-      "start_time": 1804028400,
+      "start_time": 1803434400,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "781493597",
+          "event_id": "781480529",
           "event_league_id": 1528791,
-          "home_odds": 3.885,
-          "draw_odds": 3.255,
-          "away_odds": 2.193
+          "home_odds": 4.54,
+          "draw_odds": 3.815,
+          "away_odds": 1.858
         },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781493611",
+          "event_league_id": 1528791,
+          "home_odds": 1.83,
+          "draw_odds": 3.805,
+          "away_odds": 4.73
+        }
+      ]
+    },
+    {
+      "home_team": "Guayaquil City",
+      "away_team": "Barcelona Sporting Club",
+      "league": "Copa Sudamericana",
+      "start_time": 1803515400,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781480523",
+          "event_league_id": 1528791,
+          "home_odds": 4.645,
+          "draw_odds": 3.51,
+          "away_odds": 1.921
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781493594",
+          "event_league_id": 1528791,
+          "home_odds": 1.84,
+          "draw_odds": 3.635,
+          "away_odds": 4.945
+        }
+      ]
+    },
+    {
+      "home_team": "Nacional Potosi",
+      "away_team": "Club Aurora",
+      "league": "Copa Sudamericana",
+      "start_time": 1803506400,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781472782",
+          "event_league_id": 1528791,
+          "home_odds": 1.813,
+          "draw_odds": 3.81,
+          "away_odds": 4.84
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781492221",
+          "event_league_id": 1528791,
+          "home_odds": 4.79,
+          "draw_odds": 3.81,
+          "away_odds": 1.82
+        }
+      ]
+    },
+    {
+      "home_team": "Sportivo Ameliano",
+      "away_team": "Sportivo Trinidense",
+      "league": "Copa Sudamericana",
+      "start_time": 1803429000,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781480517",
+          "event_league_id": 1528791,
+          "home_odds": 2.688,
+          "draw_odds": 3.615,
+          "away_odds": 2.688
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781493608",
+          "event_league_id": 1528791,
+          "home_odds": 2.619,
+          "draw_odds": 3.64,
+          "away_odds": 2.747
+        }
+      ]
+    },
+    {
+      "home_team": "Deportivo Cali",
+      "away_team": "Atletico Bucaramanga",
+      "league": "Copa Sudamericana",
+      "start_time": 1803607200,
+      "odds": [
         {
           "bookmaker": "1xBet Ghana",
           "event_id": "781480526",
@@ -9602,6 +9618,134 @@
           "home_odds": 2.309,
           "draw_odds": 3.21,
           "away_odds": 3.625
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781493597",
+          "event_league_id": 1528791,
+          "home_odds": 3.885,
+          "draw_odds": 3.255,
+          "away_odds": 2.193
+        }
+      ]
+    },
+    {
+      "home_team": "Club Guarani",
+      "away_team": "Cerro Porteno",
+      "league": "Copa Sudamericana",
+      "start_time": 1803515400,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781480520",
+          "event_league_id": 1528791,
+          "home_odds": 3.39,
+          "draw_odds": 3.805,
+          "away_odds": 2.16
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781493603",
+          "event_league_id": 1528791,
+          "home_odds": 2.171,
+          "draw_odds": 3.81,
+          "away_odds": 3.36
+        }
+      ]
+    },
+    {
+      "home_team": "Nublense",
+      "away_team": "Deportes Limache",
+      "league": "Copa Sudamericana",
+      "start_time": 1803420000,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781479868",
+          "event_league_id": 1528791,
+          "home_odds": 1.889,
+          "draw_odds": 3.92,
+          "away_odds": 4.23
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781492770",
+          "event_league_id": 1528791,
+          "home_odds": 4.785,
+          "draw_odds": 4.04,
+          "away_odds": 1.772
+        }
+      ]
+    },
+    {
+      "home_team": "Independiente Medellin",
+      "away_team": "Once Caldas",
+      "league": "Copa Sudamericana",
+      "start_time": 1803429000,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781479865",
+          "event_league_id": 1528791,
+          "home_odds": 1.905,
+          "draw_odds": 3.705,
+          "away_odds": 4.425
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781493600",
+          "event_league_id": 1528791,
+          "home_odds": 5.0,
+          "draw_odds": 3.98,
+          "away_odds": 1.756
+        }
+      ]
+    },
+    {
+      "home_team": "Universidad Catolica Santiago",
+      "away_team": "Deportes La Serena",
+      "league": "Copa Sudamericana",
+      "start_time": 1803592800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781479871",
+          "event_league_id": 1528791,
+          "home_odds": 1.518,
+          "draw_odds": 5.06,
+          "away_odds": 6.09
+        },
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781492767",
+          "event_league_id": 1528791,
+          "home_odds": 6.85,
+          "draw_odds": 5.11,
+          "away_odds": 1.473
+        }
+      ]
+    },
+    {
+      "home_team": "Halifax Town",
+      "away_team": "Carlisle United",
+      "league": "England National League",
+      "start_time": 1799178300,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784285208",
+          "event_league_id": 1256221,
+          "home_odds": 2.23,
+          "draw_odds": 3.5,
+          "away_odds": 2.6
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77140628",
+          "event_league_id": null,
+          "home_odds": 2.4,
+          "draw_odds": 3.6,
+          "away_odds": 2.6
         }
       ]
     },
@@ -9623,81 +9767,9 @@
           "bookmaker": "SportyBet Ghana",
           "event_id": "sr:match:76122392",
           "event_league_id": null,
-          "home_odds": 3.25,
-          "draw_odds": 3.9,
-          "away_odds": 1.94
-        }
-      ]
-    },
-    {
-      "home_team": "Gateshead",
-      "away_team": "Boston United",
-      "league": "England National League",
-      "start_time": 1799506800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784287329",
-          "event_league_id": 1256221,
-          "home_odds": 2.733,
-          "draw_odds": 3.4,
-          "away_odds": 2.24
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72741038",
-          "event_league_id": null,
-          "home_odds": 3.0,
-          "draw_odds": 3.6,
-          "away_odds": 2.15
-        }
-      ]
-    },
-    {
-      "home_team": "Halifax Town",
-      "away_team": "Carlisle United",
-      "league": "England National League",
-      "start_time": 1799178300,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784285208",
-          "event_league_id": 1256221,
-          "home_odds": 2.45,
-          "draw_odds": 3.5,
-          "away_odds": 2.36
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77140628",
-          "event_league_id": null,
-          "home_odds": 2.75,
-          "draw_odds": 3.6,
-          "away_odds": 2.3
-        }
-      ]
-    },
-    {
-      "home_team": "Solihull Moors",
-      "away_team": "Wealdstone",
-      "league": "England National League",
-      "start_time": 1799506800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784287326",
-          "event_league_id": 1256221,
-          "home_odds": 2.06,
-          "draw_odds": 3.34,
-          "away_odds": 3.11
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72741046",
-          "event_league_id": null,
-          "home_odds": 2.15,
-          "draw_odds": 3.6,
-          "away_odds": 2.9
+          "home_odds": 2.95,
+          "draw_odds": 3.75,
+          "away_odds": 2.1
         }
       ]
     },
@@ -9712,8 +9784,8 @@
           "event_id": "784287968",
           "event_league_id": 1256221,
           "home_odds": 1.31,
-          "draw_odds": 5.1,
-          "away_odds": 6.8
+          "draw_odds": 5.0,
+          "away_odds": 7.01
         },
         {
           "bookmaker": "SportyBet Ghana",
@@ -9722,6 +9794,150 @@
           "home_odds": 1.37,
           "draw_odds": 5.1,
           "away_odds": 6.4
+        }
+      ]
+    },
+    {
+      "home_team": "Kidderminster Harriers",
+      "away_team": "Altrincham",
+      "league": "England National League",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784287335",
+          "event_league_id": 1256221,
+          "home_odds": 2.755,
+          "draw_odds": 3.26,
+          "away_odds": 2.29
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72741042",
+          "event_league_id": null,
+          "home_odds": 2.8,
+          "draw_odds": 3.33,
+          "away_odds": 2.35
+        }
+      ]
+    },
+    {
+      "home_team": "Gateshead",
+      "away_team": "Boston United",
+      "league": "England National League",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784287329",
+          "event_league_id": 1256221,
+          "home_odds": 2.668,
+          "draw_odds": 3.62,
+          "away_odds": 2.2
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72741038",
+          "event_league_id": null,
+          "home_odds": 2.8,
+          "draw_odds": 3.5,
+          "away_odds": 2.25
+        }
+      ]
+    },
+    {
+      "home_team": "Hartlepool United",
+      "away_team": "Fylde",
+      "league": "England National League",
+      "start_time": 1799497800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784287971",
+          "event_league_id": 1256221,
+          "home_odds": 2.32,
+          "draw_odds": 3.5,
+          "away_odds": 2.49
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72741034",
+          "event_league_id": null,
+          "home_odds": 2.35,
+          "draw_odds": 3.8,
+          "away_odds": 2.6
+        }
+      ]
+    },
+    {
+      "home_team": "Solihull Moors",
+      "away_team": "Wealdstone",
+      "league": "England National League",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784287326",
+          "event_league_id": 1256221,
+          "home_odds": 2.1,
+          "draw_odds": 3.38,
+          "away_odds": 2.999
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72741046",
+          "event_league_id": null,
+          "home_odds": 2.15,
+          "draw_odds": 3.6,
+          "away_odds": 2.9
+        }
+      ]
+    },
+    {
+      "home_team": "Scunthorpe United",
+      "away_team": "Tamworth",
+      "league": "England National League",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784310666",
+          "event_league_id": 1256221,
+          "home_odds": 1.77,
+          "draw_odds": 3.85,
+          "away_odds": 3.555
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72741044",
+          "event_league_id": null,
+          "home_odds": 1.81,
+          "draw_odds": 4.1,
+          "away_odds": 3.5
+        }
+      ]
+    },
+    {
+      "home_team": "Southend United",
+      "away_team": "Worthing",
+      "league": "England National League",
+      "start_time": 1799506800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "784287341",
+          "event_league_id": 1256221,
+          "home_odds": 1.55,
+          "draw_odds": 4.3,
+          "away_odds": 4.375
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:72741048",
+          "event_league_id": null,
+          "home_odds": 1.63,
+          "draw_odds": 4.4,
+          "away_odds": 4.2
         }
       ]
     },
@@ -9759,8 +9975,8 @@
           "bookmaker": "1xBet Ghana",
           "event_id": "784287338",
           "event_league_id": 1256221,
-          "home_odds": 2.68,
-          "draw_odds": 3.24,
+          "home_odds": 2.806,
+          "draw_odds": 3.2,
           "away_odds": 2.29
         },
         {
@@ -9774,78 +9990,6 @@
       ]
     },
     {
-      "home_team": "Southend United",
-      "away_team": "Worthing",
-      "league": "England National League",
-      "start_time": 1799506800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784287341",
-          "event_league_id": 1256221,
-          "home_odds": 1.49,
-          "draw_odds": 4.4,
-          "away_odds": 4.825
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72741048",
-          "event_league_id": null,
-          "home_odds": 1.63,
-          "draw_odds": 4.4,
-          "away_odds": 4.2
-        }
-      ]
-    },
-    {
-      "home_team": "Kidderminster Harriers",
-      "away_team": "Altrincham",
-      "league": "England National League",
-      "start_time": 1799506800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784287335",
-          "event_league_id": 1256221,
-          "home_odds": 2.755,
-          "draw_odds": 3.24,
-          "away_odds": 2.3
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72741042",
-          "event_league_id": null,
-          "home_odds": 2.55,
-          "draw_odds": 3.33,
-          "away_odds": 2.6
-        }
-      ]
-    },
-    {
-      "home_team": "Hartlepool United",
-      "away_team": "Fylde",
-      "league": "England National League",
-      "start_time": 1799497800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784287971",
-          "event_league_id": 1256221,
-          "home_odds": 2.3,
-          "draw_odds": 3.46,
-          "away_odds": 2.53
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72741034",
-          "event_league_id": null,
-          "home_odds": 2.35,
-          "draw_odds": 3.8,
-          "away_odds": 2.6
-        }
-      ]
-    },
-    {
       "home_team": "Harrogate Town",
       "away_team": "Carlisle United",
       "league": "England National League",
@@ -9853,11 +9997,11 @@
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "784280345",
+          "event_id": "784310663",
           "event_league_id": 1256221,
-          "home_odds": 2.785,
-          "draw_odds": 3.6,
-          "away_odds": 2.21
+          "home_odds": 2.792,
+          "draw_odds": 3.54,
+          "away_odds": 2.15
         },
         {
           "bookmaker": "SportyBet Ghana",
@@ -9870,194 +10014,26 @@
       ]
     },
     {
-      "home_team": "Scunthorpe United",
-      "away_team": "Tamworth",
+      "home_team": "Eastleigh",
+      "away_team": "Forest Green Rovers",
       "league": "England National League",
       "start_time": 1799506800,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "784280348",
+          "event_id": "784310090",
           "event_league_id": 1256221,
-          "home_odds": 1.81,
-          "draw_odds": 3.95,
-          "away_odds": 3.485
+          "home_odds": 4.18,
+          "draw_odds": 3.92,
+          "away_odds": 1.635
         },
         {
           "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72741044",
+          "event_id": "sr:match:72741036",
           "event_league_id": null,
-          "home_odds": 1.81,
+          "home_odds": 4.3,
           "draw_odds": 4.1,
-          "away_odds": 3.5
-        }
-      ]
-    },
-    {
-      "home_team": "Pachuca",
-      "away_team": "Monterrey",
-      "league": "Mexico Liga MX",
-      "start_time": 1799632800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781484520",
-          "event_league_id": 2306111,
-          "home_odds": 2.23,
-          "draw_odds": 3.4,
-          "away_odds": 2.965
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77839494",
-          "event_league_id": null,
-          "home_odds": 2.25,
-          "draw_odds": 3.5,
-          "away_odds": 2.9
-        }
-      ]
-    },
-    {
-      "home_team": "Deportivo Toluca",
-      "away_team": "Puebla",
-      "league": "Mexico Liga MX",
-      "start_time": 1799625600,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781486648",
-          "event_league_id": 2306111,
-          "home_odds": 1.29,
-          "draw_odds": 5.35,
-          "away_odds": 8.55
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77839492",
-          "event_league_id": null,
-          "home_odds": 1.31,
-          "draw_odds": 5.6,
-          "away_odds": 7.75
-        }
-      ]
-    },
-    {
-      "home_team": "Atletico San Luis",
-      "away_team": "Pumas UNAM",
-      "league": "Mexico Liga MX",
-      "start_time": 1799535600,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781901659",
-          "event_league_id": 2306111,
-          "home_odds": 2.58,
-          "draw_odds": 3.38,
-          "away_odds": 2.48
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77839484",
-          "event_league_id": null,
-          "home_odds": 2.55,
-          "draw_odds": 3.5,
-          "away_odds": 2.55
-        }
-      ]
-    },
-    {
-      "home_team": "Atlante",
-      "away_team": "Queretaro",
-      "league": "Mexico Liga MX",
-      "start_time": 1799456400,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781535494",
-          "event_league_id": 2306111,
-          "home_odds": 2.18,
-          "draw_odds": 3.35,
-          "away_odds": 3.105
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77839478",
-          "event_league_id": null,
-          "home_odds": 2.25,
-          "draw_odds": 3.5,
-          "away_odds": 3.1
-        }
-      ]
-    },
-    {
-      "home_team": "Juarez",
-      "away_team": "Cruz Azul",
-      "league": "Mexico Liga MX",
-      "start_time": 1799463600,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781485057",
-          "event_league_id": 2306111,
-          "home_odds": 5.67,
-          "draw_odds": 4.4,
-          "away_odds": 1.48
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77839482",
-          "event_league_id": null,
-          "home_odds": 5.6,
-          "draw_odds": 4.5,
-          "away_odds": 1.52
-        }
-      ]
-    },
-    {
-      "home_team": "Club America",
-      "away_team": "Club Necaxa",
-      "league": "Mexico Liga MX",
-      "start_time": 1799542800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781487174",
-          "event_league_id": 2306111,
-          "home_odds": 1.41,
-          "draw_odds": 4.7,
-          "away_odds": 6.36
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77839488",
-          "event_league_id": null,
-          "home_odds": 1.45,
-          "draw_odds": 4.75,
-          "away_odds": 5.9
-        }
-      ]
-    },
-    {
-      "home_team": "Tigres de la UANL",
-      "away_team": "Santos Laguna",
-      "league": "Mexico Liga MX",
-      "start_time": 1799542800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "781485060",
-          "event_league_id": 2306111,
-          "home_odds": 1.81,
-          "draw_odds": 3.78,
-          "away_odds": 3.81
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:77839486",
-          "event_league_id": null,
-          "home_odds": 1.83,
-          "draw_odds": 3.75,
-          "away_odds": 3.9
+          "away_odds": 1.66
         }
       ]
     },
@@ -10086,26 +10062,170 @@
       ]
     },
     {
-      "home_team": "Bourg-en-Bresse Peronnas 01",
-      "away_team": "Orleans",
-      "league": "France Ligue 3",
-      "start_time": 1800107100,
+      "home_team": "Atletico San Luis",
+      "away_team": "Pumas UNAM",
+      "league": "Mexico Liga MX",
+      "start_time": 1799535600,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "782873786",
-          "event_league_id": 3063164,
-          "home_odds": 3.22,
-          "draw_odds": 3.05,
-          "away_odds": 2.14
+          "event_id": "781901659",
+          "event_league_id": 2306111,
+          "home_odds": 2.58,
+          "draw_odds": 3.38,
+          "away_odds": 2.48
         },
         {
           "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72524084",
+          "event_id": "sr:match:77839484",
           "event_league_id": null,
-          "home_odds": 3.2,
-          "draw_odds": 3.1,
-          "away_odds": 2.15
+          "home_odds": 2.55,
+          "draw_odds": 3.5,
+          "away_odds": 2.55
+        }
+      ]
+    },
+    {
+      "home_team": "Tigres de la UANL",
+      "away_team": "Santos Laguna",
+      "league": "Mexico Liga MX",
+      "start_time": 1799542800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781485060",
+          "event_league_id": 2306111,
+          "home_odds": 1.81,
+          "draw_odds": 3.78,
+          "away_odds": 3.81
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77839486",
+          "event_league_id": null,
+          "home_odds": 1.83,
+          "draw_odds": 3.75,
+          "away_odds": 3.9
+        }
+      ]
+    },
+    {
+      "home_team": "Deportivo Toluca",
+      "away_team": "Puebla",
+      "league": "Mexico Liga MX",
+      "start_time": 1799625600,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781486648",
+          "event_league_id": 2306111,
+          "home_odds": 1.29,
+          "draw_odds": 5.35,
+          "away_odds": 8.55
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77839492",
+          "event_league_id": null,
+          "home_odds": 1.31,
+          "draw_odds": 5.6,
+          "away_odds": 7.75
+        }
+      ]
+    },
+    {
+      "home_team": "Club America",
+      "away_team": "Club Necaxa",
+      "league": "Mexico Liga MX",
+      "start_time": 1799542800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781487174",
+          "event_league_id": 2306111,
+          "home_odds": 1.41,
+          "draw_odds": 4.7,
+          "away_odds": 6.36
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77839488",
+          "event_league_id": null,
+          "home_odds": 1.45,
+          "draw_odds": 4.75,
+          "away_odds": 5.9
+        }
+      ]
+    },
+    {
+      "home_team": "Atlante",
+      "away_team": "Queretaro",
+      "league": "Mexico Liga MX",
+      "start_time": 1799456400,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781535494",
+          "event_league_id": 2306111,
+          "home_odds": 2.18,
+          "draw_odds": 3.35,
+          "away_odds": 3.105
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77839478",
+          "event_league_id": null,
+          "home_odds": 2.25,
+          "draw_odds": 3.5,
+          "away_odds": 3.1
+        }
+      ]
+    },
+    {
+      "home_team": "Pachuca",
+      "away_team": "Monterrey",
+      "league": "Mexico Liga MX",
+      "start_time": 1799632800,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781484520",
+          "event_league_id": 2306111,
+          "home_odds": 2.23,
+          "draw_odds": 3.4,
+          "away_odds": 2.965
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77839494",
+          "event_league_id": null,
+          "home_odds": 2.25,
+          "draw_odds": 3.5,
+          "away_odds": 2.9
+        }
+      ]
+    },
+    {
+      "home_team": "Juarez",
+      "away_team": "Cruz Azul",
+      "league": "Mexico Liga MX",
+      "start_time": 1799463600,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "781485057",
+          "event_league_id": 2306111,
+          "home_odds": 5.67,
+          "draw_odds": 4.4,
+          "away_odds": 1.48
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:77839482",
+          "event_league_id": null,
+          "home_odds": 5.6,
+          "draw_odds": 4.5,
+          "away_odds": 1.52
         }
       ]
     },
@@ -10158,50 +10278,26 @@
       ]
     },
     {
-      "home_team": "Lyngby",
-      "away_team": "Brondby",
-      "league": "Denmark Superliga",
-      "start_time": 1803319200,
+      "home_team": "Bourg-en-Bresse Peronnas 01",
+      "away_team": "Orleans",
+      "league": "France Ligue 3",
+      "start_time": 1800107100,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "780868147",
-          "event_league_id": 8773,
-          "home_odds": 3.26,
-          "draw_odds": 3.72,
-          "away_odds": 2.02
+          "event_id": "782873786",
+          "event_league_id": 3063164,
+          "home_odds": 3.22,
+          "draw_odds": 3.05,
+          "away_odds": 2.14
         },
         {
           "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:71925138",
+          "event_id": "sr:match:72524084",
           "event_league_id": null,
-          "home_odds": 3.4,
-          "draw_odds": 3.7,
-          "away_odds": 1.98
-        }
-      ]
-    },
-    {
-      "home_team": "SonderjyskE",
-      "away_team": "AGF Aarhus",
-      "league": "Denmark Superliga",
-      "start_time": 1803222000,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "777575393",
-          "event_league_id": 8773,
-          "home_odds": 3.835,
-          "draw_odds": 3.84,
-          "away_odds": 1.82
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:71925142",
-          "event_league_id": null,
-          "home_odds": 4.0,
-          "draw_odds": 3.9,
-          "away_odds": 1.79
+          "home_odds": 3.2,
+          "draw_odds": 3.1,
+          "away_odds": 2.15
         }
       ]
     },
@@ -10226,6 +10322,30 @@
           "home_odds": 2.55,
           "draw_odds": 3.7,
           "away_odds": 2.45
+        }
+      ]
+    },
+    {
+      "home_team": "SonderjyskE",
+      "away_team": "AGF Aarhus",
+      "league": "Denmark Superliga",
+      "start_time": 1803222000,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "777575393",
+          "event_league_id": 8773,
+          "home_odds": 3.835,
+          "draw_odds": 3.84,
+          "away_odds": 1.82
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:71925142",
+          "event_league_id": null,
+          "home_odds": 4.0,
+          "draw_odds": 3.9,
+          "away_odds": 1.79
         }
       ]
     },
@@ -10278,122 +10398,26 @@
       ]
     },
     {
-      "home_team": "Ayr United",
-      "away_team": "Arbroath",
-      "league": "Scotland Championship",
-      "start_time": 1799506800,
+      "home_team": "Lyngby",
+      "away_team": "Brondby",
+      "league": "Denmark Superliga",
+      "start_time": 1803319200,
       "odds": [
         {
           "bookmaker": "1xBet Ghana",
-          "event_id": "784297905",
-          "event_league_id": 281713,
-          "home_odds": 1.78,
-          "draw_odds": 3.5,
-          "away_odds": 4.39
+          "event_id": "780868147",
+          "event_league_id": 8773,
+          "home_odds": 3.26,
+          "draw_odds": 3.72,
+          "away_odds": 2.02
         },
         {
           "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72202800",
+          "event_id": "sr:match:71925138",
           "event_league_id": null,
-          "home_odds": 1.79,
-          "draw_odds": 3.5,
-          "away_odds": 4.4
-        }
-      ]
-    },
-    {
-      "home_team": "Stenhousemuir",
-      "away_team": "Greenock Morton",
-      "league": "Scotland Championship",
-      "start_time": 1799506800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784297908",
-          "event_league_id": 281713,
-          "home_odds": 2.18,
-          "draw_odds": 3.3,
-          "away_odds": 3.215
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72202808",
-          "event_league_id": null,
-          "home_odds": 2.15,
-          "draw_odds": 3.33,
-          "away_odds": 3.3
-        }
-      ]
-    },
-    {
-      "home_team": "Dunfermline Athletic",
-      "away_team": "Queen's Park",
-      "league": "Scotland Championship",
-      "start_time": 1799506800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784287347",
-          "event_league_id": 281713,
-          "home_odds": 1.145,
-          "draw_odds": 6.05,
-          "away_odds": 12.5
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72202802",
-          "event_league_id": null,
-          "home_odds": 1.17,
-          "draw_odds": 6.8,
-          "away_odds": 14.5
-        }
-      ]
-    },
-    {
-      "home_team": "Partick Thistle",
-      "away_team": "Livingston",
-      "league": "Scotland Championship",
-      "start_time": 1799506800,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "784287344",
-          "event_league_id": 281713,
-          "home_odds": 1.95,
-          "draw_odds": 3.34,
-          "away_odds": 3.4
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:72202806",
-          "event_league_id": null,
-          "home_odds": 2.0,
-          "draw_odds": 3.5,
-          "away_odds": 3.5
-        }
-      ]
-    },
-    {
-      "home_team": "Eintracht Frankfurt",
-      "away_team": "Freiburg",
-      "league": "Germany DFB Pokal",
-      "start_time": 1801597500,
-      "odds": [
-        {
-          "bookmaker": "1xBet Ghana",
-          "event_id": "780568386",
-          "event_league_id": 119235,
-          "home_odds": 2.48,
-          "draw_odds": 3.58,
-          "away_odds": 2.75
-        },
-        {
-          "bookmaker": "SportyBet Ghana",
-          "event_id": "sr:match:76511996",
-          "event_league_id": null,
-          "home_odds": 2.4,
-          "draw_odds": 3.59,
-          "away_odds": 2.74
+          "home_odds": 3.4,
+          "draw_odds": 3.7,
+          "away_odds": 1.98
         }
       ]
     },
@@ -10446,6 +10470,30 @@
       ]
     },
     {
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "Freiburg",
+      "league": "Germany DFB Pokal",
+      "start_time": 1801597500,
+      "odds": [
+        {
+          "bookmaker": "1xBet Ghana",
+          "event_id": "780568386",
+          "event_league_id": 119235,
+          "home_odds": 2.48,
+          "draw_odds": 3.58,
+          "away_odds": 2.75
+        },
+        {
+          "bookmaker": "SportyBet Ghana",
+          "event_id": "sr:match:76511996",
+          "event_league_id": null,
+          "home_odds": 2.4,
+          "draw_odds": 3.59,
+          "away_odds": 2.74
+        }
+      ]
+    },
+    {
       "home_team": "Porto",
       "away_team": "Benfica",
       "league": "Portugal League Cup",
@@ -10494,19 +10542,11 @@
       ]
     },
     {
-      "home_team": "Melbourne Victory",
-      "away_team": "Perth Glory",
+      "home_team": "Melbourne Victory (Bookings)",
+      "away_team": "Perth Glory (Bookings)",
       "league": "Australia - A League",
       "start_time": 1798956000,
       "odds": [
-        {
-          "bookmaker": "Pinnacle",
-          "event_id": "pinnacle_1642466426",
-          "event_league_id": null,
-          "home_odds": 1.7519,
-          "draw_odds": 4.06,
-          "away_odds": 4.51
-        },
         {
           "bookmaker": "Pinnacle",
           "event_id": "pinnacle_1642726839",
@@ -10514,6 +10554,14 @@
           "home_odds": 3.17,
           "draw_odds": 3.84,
           "away_odds": 1.9709
+        },
+        {
+          "bookmaker": "Pinnacle",
+          "event_id": "pinnacle_1642466426",
+          "event_league_id": null,
+          "home_odds": 1.7519,
+          "draw_odds": 4.08,
+          "away_odds": 4.6
         }
       ]
     }
